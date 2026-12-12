@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"Unclassified payment types are not reported as per the contract, making the data unreliable.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 324,
+   "outputTokens": 67,
+   "totalTokens": 391
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

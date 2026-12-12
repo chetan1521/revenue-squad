@@ -1,0 +1,117 @@
+
+12:43:53 ▶ INGEST: fingerprint inputs
+12:43:53 RUN D12__openai-gpt-oss-120b-1-0_20261212T124353_a0f944  month=2024-01  label=D12__openai-gpt-oss-120b-1-0  model=openai.gpt-oss-120b-1:0
+           contract v1  baseline months ['2024-01']
+           input hashes: source=a0f944ea51bd, zones=1a99e1050922, contract=949ea9fb5059, baseline=110223ef3edf, limits=8929be1b82f8
+12:43:53   done in 68 ms
+
+12:43:53 ▶ PROFILE: profiler agent checks the source for drift
+12:43:53   SQL c1 [profiler] read source schema: ok, 19 rows, 5 ms
+               │ DESCRIBE raw_trips
+                 columns: column_name, column_type, null, key, default, extra
+               → ["VendorID", "INTEGER", "YES", null, null, null]
+               → ["tpep_pickup_datetime", "TIMESTAMP", "YES", null, null, null]
+               → ["tpep_dropoff_datetime", "TIMESTAMP", "YES", null, null, null]
+               → ["passenger_count", "BIGINT", "YES", null, null, null]
+               → ["trip_distance", "DOUBLE", "YES", null, null, null]
+               → ["RatecodeID", "BIGINT", "YES", null, null, null]
+               → ["store_and_fwd_flag", "VARCHAR", "YES", null, null, null]
+               → ["PULocationID", "INTEGER", "YES", null, null, null]
+               → ["DOLocationID", "INTEGER", "YES", null, null, null]
+               → ["payment_type", "BIGINT", "YES", null, null, null]
+               → ["fare_amount", "DOUBLE", "YES", null, null, null]
+               → ["extra", "DOUBLE", "YES", null, null, null]
+               → … 7 more rows
+12:43:53   SQL c2 [profiler] row count and per-column stats: ok, 1 rows, 207 ms
+               │ SELECT count(*) AS n, count("VendorID") AS nn_0, avg(TRY_CAST("VendorID" AS DOUBLE)) AS avg_0, min(TRY_CAST("VendorID" AS DOUBLE)) AS min_0, max(TRY_CAST("VendorID" AS DOUBLE)) AS max_0, count("tpep_pickup_datetime") AS nn_1, avg(TRY_CAST("tpep_pickup_datetime" AS DOUBLE)) AS avg_1, min(TRY_CAST("tpep_pickup_datetime" AS DOUBLE)) AS min_1, max(TRY_CAST("tpep_pickup_datetime" AS DOUBLE)) AS max_1, count("tpep_dropoff_datetime") AS nn_2, avg(TRY_CAST("tpep_dropoff_datetime" AS DOUBLE)) AS avg_2, min(TRY_CAST("tpep_dropoff_datetime" AS DOUBLE)) AS min_2, max(TRY_CAST("tpep_dropoff_datetime" AS DOUBLE)) AS max_2, count("passenger_count") AS nn_3, avg(TRY_CAST("passenger_count" AS DOUBLE)) AS avg_3, min(TRY_CAST("passenger_count" AS DOUBLE)) AS min_3, max(TRY_CAST("passenger_count" AS DOUBLE)) AS max_3, count("trip_distance") AS nn_4, avg(TRY_CAST("trip_distance" AS DOUBLE)) AS avg_4, min(TRY_CAST("trip_distance" AS DOUBLE)) AS min_4, max(TRY_CAST("trip_distance" AS DOUBLE)) AS max_4, count("RatecodeID") AS nn_5, avg(TRY_CAST("RatecodeID" AS DOUBLE)) AS avg_5, min(TRY_CAST("RatecodeID" AS DOUBLE)) AS min_5, max(TRY_CAST("RatecodeID" AS DOUBLE)) AS max_5, count("store_and_fwd_flag") AS nn_6, avg(TRY_CAST("store_and_fwd_flag" AS DOUBLE)) AS avg_6, min(TRY_CAST("store_and_fwd_flag" AS DOUBLE)) AS min_6, max(TRY_CAST("store_and_fwd_flag" AS DOUBLE)) AS max_6, count("PULocationID") AS nn_7, avg(TRY_CAST("PULocationID" AS DOUBLE)) AS avg_7, min(TRY_CAST("PULocationID" AS DOUBLE)) AS min_7, max(TRY_CAST("PULocationID" AS DOUBLE)) AS max_7, count("DOLocationID") AS nn_8, avg(TRY_CAST("DOLocationID" AS DOUBLE)) AS avg_8, min(TRY_CAST("DOLocationID" AS DOUBLE)) AS min_8, max(TRY_CAST("DOLocationID" AS DOUBLE)) AS max_8, count("payment_type") AS nn_9, avg(TRY_CAST("payment_type" AS DOUBLE)) AS avg_9, min(TRY_CAST("payment_type" AS DOUBLE)) AS min_9, max(TRY_CAST("payment_type" AS DOUBLE)) AS max_9, count("fare_amount") AS nn_10, avg(TRY_CAST("fare_amount" AS DOUBLE)) AS avg_10, min(TRY_CAST("fare_amount" AS DOUBLE)) AS min_10, max(TRY_CAST("fare_amount" AS DOUBLE)) AS max_10, count("extra") AS nn_11, avg(TRY_CAST("extra" AS DOUBLE)) AS avg_11, min(TRY_CAST("extra" AS DOUBLE)) AS min_11, max(TRY_CAST("extra" AS DOUBLE)) AS max_11, count("mta_tax") AS nn_12, avg(TRY_CAST("mta_tax" AS DOUBLE)) AS avg_12, min(TRY_CAST("mta_tax" AS DOUBLE)) AS min_12, max(TRY_CAST("mta_tax" AS DOUBLE)) AS max_12, count("tolls_amount") AS nn_13, avg(TRY_CAST("tolls_amount" AS DOUBLE)) AS avg_13, min(TRY_CAST("tolls_amount" AS DOUBLE)) AS min_13, max(TRY_CAST("tolls_amount" AS DOUBLE)) AS max_13, count("improvement_surcharge") AS nn_14, avg(TRY_CAST("improvement_surcharge" AS DOUBLE)) AS avg_14, min(TRY_CAST("improvement_surcharge" AS DOUBLE)) AS min_14, max(TRY_CAST("improvement_surcharge" AS DOUBLE)) AS max_14, count("total_amount") AS nn_15, avg(TRY_CAST("total_amount" AS DOUBLE)) AS avg_15, min(TRY_CAST("total_amount" AS DOUBLE)) AS min_15, max(TRY_CAST("total_amount" AS DOUBLE)) AS max_15, count("congestion_surcharge") AS nn_16, avg(TRY_CAST("congestion_surcharge" AS DOUBLE)) AS avg_16, min(TRY_CAST("congestion_surcharge" AS DOUBLE)) AS min_16, max(TRY_CAST("congestion_surcharge" AS DOUBLE)) AS max_16, count("Airport_fee") AS nn_17, avg(TRY_CAST("Airport_fee" AS DOUBLE)) AS avg_17, min(TRY_CAST("Airport_fee" AS DOUBLE)) AS min_17, max(TRY_CAST("Airport_fee" AS DOUBLE)) AS max_17, count("tolls_v2") AS nn_18, avg(TRY_CAST("tolls_v2" AS DOUBLE)) AS avg_18, min(TRY_CAST("tolls_v2" AS DOUBLE)) AS min_18, max(TRY_CAST("tolls_v2" AS DOUBLE)) AS max_18 FROM raw_trips
+                 columns: n, nn_0, avg_0, min_0, max_0, nn_1, avg_1, min_1, max_1, nn_2, avg_2, min_2, max_2, nn_3, avg_3, min_3, max_3, nn_4, avg_4, min_4, max_4, nn_5, avg_5, min_5, max_5, nn_6, avg_6, min_6, max_6, nn_7, avg_7, min_7, max_7, nn_8, avg_8, min_8, max_8, nn_9, avg_9, min_9, max_9, nn_10, avg_10, min_10, max_10, nn_11, avg_11, min_11, max_11, nn_12, avg_12, min_12, max_12, nn_13, avg_13, min_13, max_13, nn_14, avg_14, min_14, max_14, nn_15, avg_15, min_15, max_15, nn_16, avg_16, min_16, max_16, nn_17, avg_17, min_17, max_17, nn_18, avg_18, min_18, max_18
+               → [2964624, 2964624, 1.7542042431013174, 1.0, 6.0, 2964624, null, null, null, 2964624, null, null, null, 2824462, 1.3392808966805005, 0.0, 9.0, 2964624, 3.65216917895828, 0.0, 312722.3, 2824462, 2.0693…
+12:43:53   FINDING F1 schema_missing on tip_amount: required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']  [rule says NEEDS_REVIEW]
+12:43:53   FINDING F2 schema_new on tolls_v2: unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition  [rule says WARN]
+12:43:57   MODEL l1 [profiler] drift_analysis (prompt 18923bca58f0): ok, openai.gpt-oss-120b-1:0 (live), tokens 520 in / 257 out, $0.00023, 3397 ms
+               budget after call: llm_calls [1, 15], tokens [777, 120000], cost [0.000232, 0.5]
+               ┌ SYSTEM PROMPT
+               │ You are the drift analyst in a pipeline that produces a monthly taxi revenue summary for a finance team. A silent wrong number is the worst possible outcome; refusing is acceptable.
+               │ 
+               │ You receive findings describing how this month's source file differs from the baseline it was built against. For each finding, propose one action:
+               │ - INFO: expected variation, nothing to do
+               │ - ADAPT: safe to handle. For a missing required column, set "mapping_to" to the source column that carries the same data
+               │ - WARN: proceed, but flag it in the report
+               │ - STOP: refuse; the number can't be trusted
+               │ 
+               │ Rules:
+               │ - Your proposals are checked by deterministic rules. You may be stricter than the rule action, never looser.
+               │ - Only map a missing column to a candidate whose type, null rate and mean match the missing column's baseline. A similar name is not enough.
+               │ - If unsure, propose STOP.
+               │ 
+               │ Reply with ONLY a JSON object:
+               │ {"proposals": [{"finding_id": "F1", "action": "INFO|ADAPT|WARN|STOP", "mapping_to": null, "rationale": "one sentence"}]}
+               ├ USER MESSAGE (everything the model was shown)
+               │ {
+               │  "month": "2024-01",
+               │  "findings": [
+               │   {
+               │    "finding_id": "F1",
+               │    "kind": "schema_missing",
+               │    "column": "tip_amount",
+               │    "detail": "required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']",
+               │    "rule_action": "NEEDS_REVIEW",
+               │    "missing_column_baseline": {
+               │     "family": "numeric",
+               │     "null_rate_max": 0.0,
+               │     "mean_min": 3.33587,
+               │     "mean_max": 3.33587
+               │    },
+               │    "candidates": {
+               │     "tolls_v2": {
+               │      "type": "DOUBLE",
+               │      "null_rate": 0.0,
+               │      "mean": 0.527021,
+               │      "min": -80.0,
+               │      "max": 115.92
+               │     }
+               │    }
+               │   },
+               │   {
+               │    "finding_id": "F2",
+               │    "kind": "schema_new",
+               │    "column": "tolls_v2",
+               │    "detail": "unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition",
+               │    "rule_action": "WARN"
+               │   }
+               │  ]
+               │ }
+               └ RESPONSE
+                 {
+                   "proposals": [
+                     {
+                       "finding_id": "F1",
+                       "action": "STOP",
+                       "mapping_to": null,
+                       "rationale": "No candidate matches required type, null rate, and mean for 'tip_amount', so the revenue cannot be trusted"
+                     },
+                     {
+                       "finding_id": "F2",
+                       "action": "WARN",
+                       "mapping_to": null,
+                       "rationale": "Unrecognised column 'tolls_v2' is not used in the definition; flag it"
+                     }
+                   ]
+                 }
+12:43:57       reply parsed as DriftAnalysis: valid
+12:43:57   DECISION F1: rule NEEDS_REVIEW, model proposed STOP → FINAL STOP
+               why: proposal did not map the column: [l1] No candidate matches required type, null rate, and mean for 'tip_amount', so the revenue cannot be trusted
+12:43:57   DECISION F2: rule WARN, model proposed WARN → FINAL WARN
+               why: unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition
+12:43:57   DRIFT VERDICT: STOP
+               warning: F2 unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition
+               stop_reason: F1 required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']
+12:43:57   done in 3692 ms
+
+12:43:57 ▶ REFUSE: write the refusal package
+12:43:57   REFUSAL [drift_stop]: Drift that can't be safely handled: F1 required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']
+12:43:57   done in 19 ms
+
+12:43:57 ■ REFUSED in 3.8 s
+           budget used: steps [3, 20], llm_calls [1, 15], tokens [777, 120000], cost [0.000232, 0.5], wall [3.8, 600], sql per agent {'profiler': 2}
+12:43:57   langfuse export: skipped (ExportDisabled: LANGFUSE_PUBLIC_KEY / LANGFUSE_SECRET_KEY not set)

@@ -1,0 +1,19 @@
+{
+ "columns": [
+  "TRY_CAST(VendorID AS INTEGER)"
+ ],
+ "rows": [
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   5
+  ],
+  [
+   6
+  ]
+ ]
+}

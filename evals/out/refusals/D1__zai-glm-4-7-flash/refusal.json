@@ -1,0 +1,13 @@
+{
+  "run_id": "D1__zai-glm-4-7-flash_20261212T125335_9321f9",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "repair_exhausted",
+  "reason": "verification still failing after 3 build attempts; failed checks: ['query_runs']",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "query_runs"
+  ],
+  "attempts": 3
+}

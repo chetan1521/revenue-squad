@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"About 10% of rows fall outside the target month, which suggests the file is mis-scoped or contaminated, so the monthly revenue total cannot be trusted.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 464,
+   "outputTokens": 184,
+   "totalTokens": 648
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"pulocationid\",\n      \"rationale\": \"The observed column matches the baseline in type, null rate, and mean, despite the case difference.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 415,
+   "outputTokens": 70,
+   "totalTokens": 485
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

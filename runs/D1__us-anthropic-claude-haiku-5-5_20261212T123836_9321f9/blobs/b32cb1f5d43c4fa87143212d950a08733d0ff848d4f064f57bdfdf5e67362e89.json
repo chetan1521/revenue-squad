@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"The finding gives only a case difference in the name and no type, null-rate, or mean statistics, so the mapping cannot be validated against the PULocationID baseline and the rule's ADAPT is not supported here.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 453,
+   "outputTokens": 663,
+   "totalTokens": 1116
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

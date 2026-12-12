@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Required column 'tip_amount' is missing and no candidate column exists, so tip revenue cannot be computed and the summary total would be silently wrong.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 457,
+   "outputTokens": 151,
+   "totalTokens": 608
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

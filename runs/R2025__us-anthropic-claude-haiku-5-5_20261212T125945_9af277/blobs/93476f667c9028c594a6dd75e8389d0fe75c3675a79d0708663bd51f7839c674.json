@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"INFO\", \"mapping_to\": null, \"rationale\": \"The new column cbd_congestion_fee is excluded from revenue by the contract, so its presence does not change the revenue figures and no handling is needed; no required column is missing, so ADAPT does not apply.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 490,
+   "outputTokens": 219,
+   "totalTokens": 709
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

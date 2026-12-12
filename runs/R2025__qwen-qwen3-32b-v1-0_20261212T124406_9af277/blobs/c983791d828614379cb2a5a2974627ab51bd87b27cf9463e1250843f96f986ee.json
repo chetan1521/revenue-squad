@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"sql\": \"WITH filtered_trips AS (SELECT *, EXTRACT(YEAR FROM tpep_pickup_datetime) * 12 + EXTRACT(MONTH FROM tpep_pickup_datetime) AS pickup_month FROM trips), month_trips AS (SELECT * FROM filtered_trips WHERE pickup_month = 2025 * 12 + 1) SELECT mt.PULocationID AS pickup_zone_id, z.borough, z.zone, mt.payment_type, CASE mt.payment_type WHEN 0 THEN 'Flex fare / unspecified' WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' END AS payment_type_label, COUNT(*) AS trips, SUM(mt.fare_amount) AS fare_revenue, SUM(mt.tip_amount) AS tip_revenue, SUM(mt.fare_amount + mt.tip_amount) AS revenue, SUM(mt.total_amount) AS gross_billed, COUNT(CASE WHEN mt.fare_amount < 0 OR mt.tip_amount < 0 THEN 1 END) AS negative_amount_trips FROM month_trips mt LEFT JOIN zones z ON z.location_id = mt.PULocationID GROUP BY mt.PULocationID, mt.payment_type, z.borough, z.zone\",\n  \"notes\": \"Query filters for January 2025 trips, calculates revenue and aggregates by pickup_zone_id and payment_type.\"\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 544,
+   "outputTokens": 316,
+   "totalTokens": 860
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

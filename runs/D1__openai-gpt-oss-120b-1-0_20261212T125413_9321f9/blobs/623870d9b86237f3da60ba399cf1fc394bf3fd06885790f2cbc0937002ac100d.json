@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"pulocationid\",\n      \"rationale\": \"Column case differs but type, null rate, and mean match baseline, safe to map to the observed column\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 448,
+   "outputTokens": 235,
+   "totalTokens": 683
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

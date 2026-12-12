@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The new column 'cbd_congestion_fee' is not part of revenue and is excluded by definition, so no mapping is needed.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 336,
+   "outputTokens": 65,
+   "totalTokens": 401
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

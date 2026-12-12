@@ -1,0 +1,15 @@
+{
+ "text": "{\"verdict\":\"ACCEPT\",\"concerns\":[]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 885,
+   "outputTokens": 448,
+   "totalTokens": 1333
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

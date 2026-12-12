@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"pulocationid\",\n      \"rationale\": \"Column exists with different case; map required PULocationID to source pulocationid\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 364,
+   "outputTokens": 164,
+   "totalTokens": 528
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

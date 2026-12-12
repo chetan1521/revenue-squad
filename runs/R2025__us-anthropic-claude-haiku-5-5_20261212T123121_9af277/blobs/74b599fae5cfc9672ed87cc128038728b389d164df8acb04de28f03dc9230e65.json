@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The new column is excluded from revenue by the contract definition, so it can be ignored without affecting the total, and no missing-column mapping is needed.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 490,
+   "outputTokens": 338,
+   "totalTokens": 828
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

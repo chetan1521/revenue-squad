@@ -1,0 +1,46 @@
+{
+ "columns": [
+  "payment_type",
+  "payment_type_label",
+  "trips",
+  "revenue",
+  "revenue_per_trip"
+ ],
+ "rows": [
+  [
+   0,
+   "Flex fare / unspecified",
+   140162.0,
+   3022194.16,
+   21.56
+  ],
+  [
+   1,
+   "Credit card",
+   2319036.0,
+   52705039.16,
+   22.73
+  ],
+  [
+   2,
+   "Cash",
+   439185.0,
+   7847434.28,
+   17.87
+  ],
+  [
+   3,
+   "No charge",
+   19595.0,
+   132615.42,
+   6.77
+  ],
+  [
+   4,
+   "Dispute",
+   46628.0,
+   64207.4,
+   1.38
+  ]
+ ]
+}

@@ -1,0 +1,257 @@
+{
+  "proceed": false,
+  "decision": {
+    "proceed": false,
+    "decisions": [
+      {
+        "finding_id": "F1",
+        "rule_action": "NEEDS_REVIEW",
+        "proposed_action": "STOP",
+        "final_action": "STOP",
+        "overridden": false,
+        "gates": [],
+        "reason": "proposal did not map the column: [l1] The only candidate has a different mean from the missing column\u2019s baseline, so it cannot be safely mapped."
+      },
+      {
+        "finding_id": "F2",
+        "rule_action": "WARN",
+        "proposed_action": "WARN",
+        "final_action": "WARN",
+        "overridden": false,
+        "gates": [],
+        "reason": "unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition"
+      }
+    ],
+    "column_map": {
+      "tpep_pickup_datetime": "tpep_pickup_datetime",
+      "PULocationID": "PULocationID",
+      "payment_type": "payment_type",
+      "fare_amount": "fare_amount",
+      "total_amount": "total_amount"
+    },
+    "casts": {},
+    "stop_reasons": [
+      "F1 required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']"
+    ],
+    "warnings": [
+      "F2 unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition"
+    ],
+    "adaptations": []
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "schema_missing",
+      "column": "tip_amount",
+      "detail": "required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']",
+      "observed": null,
+      "expected": "tip_amount",
+      "rule_action": "NEEDS_REVIEW",
+      "candidates": [
+        "tolls_v2"
+      ],
+      "evidence": [
+        "c1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "schema_new",
+      "column": "tolls_v2",
+      "detail": "unrecognised column 'tolls_v2' (DOUBLE); not used by the revenue definition",
+      "observed": "DOUBLE",
+      "expected": null,
+      "rule_action": "WARN",
+      "candidates": [],
+      "evidence": [
+        "c1"
+      ]
+    }
+  ],
+  "profile": {
+    "month": "2024-01",
+    "row_count": 2964624,
+    "columns": {
+      "VendorID": {
+        "name": "VendorID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 1.754204,
+        "min": 1.0,
+        "max": 6.0
+      },
+      "tpep_pickup_datetime": {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "tpep_dropoff_datetime": {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "passenger_count": {
+        "name": "passenger_count",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.047278,
+        "mean": 1.339281,
+        "min": 0.0,
+        "max": 9.0
+      },
+      "trip_distance": {
+        "name": "trip_distance",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 3.652169,
+        "min": 0.0,
+        "max": 312722.3
+      },
+      "RatecodeID": {
+        "name": "RatecodeID",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.047278,
+        "mean": 2.069359,
+        "min": 1.0,
+        "max": 99.0
+      },
+      "store_and_fwd_flag": {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR",
+        "family": "text",
+        "null_rate": 0.047278,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "PULocationID": {
+        "name": "PULocationID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 166.017884,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "DOLocationID": {
+        "name": "DOLocationID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 165.116712,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "payment_type": {
+        "name": "payment_type",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 1.161271,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "fare_amount": {
+        "name": "fare_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 18.175062,
+        "min": -899.0,
+        "max": 5000.0
+      },
+      "extra": {
+        "name": "extra",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 1.451598,
+        "min": -7.5,
+        "max": 14.25
+      },
+      "mta_tax": {
+        "name": "mta_tax",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.483382,
+        "min": -0.5,
+        "max": 4.0
+      },
+      "tolls_amount": {
+        "name": "tolls_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.527021,
+        "min": -80.0,
+        "max": 115.92
+      },
+      "improvement_surcharge": {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.975632,
+        "min": -1.0,
+        "max": 1.0
+      },
+      "total_amount": {
+        "name": "total_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 26.801505,
+        "min": -900.0,
+        "max": 5000.0
+      },
+      "congestion_surcharge": {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.047278,
+        "mean": 2.256122,
+        "min": -2.5,
+        "max": 2.5
+      },
+      "Airport_fee": {
+        "name": "Airport_fee",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.047278,
+        "mean": 0.141161,
+        "min": -1.75,
+        "max": 1.75
+      },
+      "tolls_v2": {
+        "name": "tolls_v2",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.527021,
+        "min": -80.0,
+        "max": 115.92
+      }
+    },
+    "payment_type_counts": {},
+    "vendor_ids": [],
+    "out_of_month_rows": null,
+    "duplicate_rows": null,
+    "evidence": {
+      "schema": "c1",
+      "column_stats": "c2"
+    }
+  },
+  "vendor_physical": null
+}

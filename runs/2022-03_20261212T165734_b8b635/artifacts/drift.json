@@ -1,0 +1,306 @@
+{
+  "proceed": true,
+  "decision": {
+    "proceed": true,
+    "decisions": [
+      {
+        "finding_id": "F1",
+        "rule_action": "INFO",
+        "proposed_action": null,
+        "final_action": "INFO",
+        "overridden": false,
+        "gates": [],
+        "reason": "optional column present as 'airport_fee' (not used for revenue)"
+      },
+      {
+        "finding_id": "F2",
+        "rule_action": "INFO",
+        "proposed_action": null,
+        "final_action": "INFO",
+        "overridden": false,
+        "gates": [],
+        "reason": "contract payment codes not seen in the reference months: [5]"
+      },
+      {
+        "finding_id": "F3",
+        "rule_action": "WARN",
+        "proposed_action": "WARN",
+        "final_action": "WARN",
+        "overridden": false,
+        "gates": [],
+        "reason": "unknown VendorID values [5]; vendor isn't part of the revenue grain"
+      },
+      {
+        "finding_id": "F4",
+        "rule_action": "INFO",
+        "proposed_action": null,
+        "final_action": "INFO",
+        "overridden": false,
+        "gates": [],
+        "reason": "89 rows (0.00%) outside the target month are excluded by the month rule"
+      }
+    ],
+    "column_map": {
+      "tpep_pickup_datetime": "tpep_pickup_datetime",
+      "PULocationID": "PULocationID",
+      "payment_type": "payment_type",
+      "fare_amount": "fare_amount",
+      "tip_amount": "tip_amount",
+      "total_amount": "total_amount"
+    },
+    "casts": {},
+    "stop_reasons": [],
+    "warnings": [
+      "F3 unknown VendorID values [5]; vendor isn't part of the revenue grain"
+    ],
+    "adaptations": []
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "schema_case",
+      "column": "Airport_fee",
+      "detail": "optional column present as 'airport_fee' (not used for revenue)",
+      "observed": "airport_fee",
+      "expected": "Airport_fee",
+      "rule_action": "INFO",
+      "candidates": [],
+      "evidence": [
+        "c1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "domain",
+      "column": "payment_type",
+      "detail": "contract payment codes not seen in the reference months: [5]",
+      "observed": [
+        5
+      ],
+      "expected": null,
+      "rule_action": "INFO",
+      "candidates": [],
+      "evidence": [
+        "c3"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "domain",
+      "column": "VendorID",
+      "detail": "unknown VendorID values [5]; vendor isn't part of the revenue grain",
+      "observed": [
+        5
+      ],
+      "expected": [
+        1,
+        2,
+        6
+      ],
+      "rule_action": "WARN",
+      "candidates": [],
+      "evidence": [
+        "c4"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "temporal",
+      "column": "tpep_pickup_datetime",
+      "detail": "89 rows (0.00%) outside the target month are excluded by the month rule",
+      "observed": 2.5e-05,
+      "expected": 0.01,
+      "rule_action": "INFO",
+      "candidates": [],
+      "evidence": [
+        "c5"
+      ]
+    }
+  ],
+  "profile": {
+    "month": "2022-03",
+    "row_count": 3627882,
+    "columns": {
+      "VendorID": {
+        "name": "VendorID",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 1.714948,
+        "min": 1.0,
+        "max": 6.0
+      },
+      "tpep_pickup_datetime": {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "tpep_dropoff_datetime": {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "passenger_count": {
+        "name": "passenger_count",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.032475,
+        "mean": 1.389029,
+        "min": 0.0,
+        "max": 9.0
+      },
+      "trip_distance": {
+        "name": "trip_distance",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 5.76129,
+        "min": 0.0,
+        "max": 286259.84
+      },
+      "RatecodeID": {
+        "name": "RatecodeID",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.032475,
+        "mean": 1.426305,
+        "min": 1.0,
+        "max": 99.0
+      },
+      "store_and_fwd_flag": {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR",
+        "family": "text",
+        "null_rate": 0.032475,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "PULocationID": {
+        "name": "PULocationID",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 164.96345,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "DOLocationID": {
+        "name": "DOLocationID",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 163.053357,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "payment_type": {
+        "name": "payment_type",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 1.180307,
+        "min": 0.0,
+        "max": 5.0
+      },
+      "fare_amount": {
+        "name": "fare_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 13.937487,
+        "min": -895.0,
+        "max": 1777.0
+      },
+      "extra": {
+        "name": "extra",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 1.02954,
+        "min": -4.5,
+        "max": 18.55
+      },
+      "mta_tax": {
+        "name": "mta_tax",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.490693,
+        "min": -0.5,
+        "max": 17.1
+      },
+      "tip_amount": {
+        "name": "tip_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 2.649623,
+        "min": -84.32,
+        "max": 466.0
+      },
+      "tolls_amount": {
+        "name": "tolls_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.491133,
+        "min": -83.0,
+        "max": 235.7
+      },
+      "improvement_surcharge": {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.296578,
+        "min": -0.3,
+        "max": 0.3
+      },
+      "total_amount": {
+        "name": "total_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 20.59364,
+        "min": -895.3,
+        "max": 1783.85
+      },
+      "congestion_surcharge": {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.032475,
+        "mean": 2.298414,
+        "min": -2.5,
+        "max": 2.75
+      },
+      "airport_fee": {
+        "name": "airport_fee",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.032475,
+        "mean": 0.087911,
+        "min": -1.25,
+        "max": 1.25
+      }
+    },
+    "payment_type_counts": {},
+    "vendor_ids": [],
+    "out_of_month_rows": null,
+    "duplicate_rows": null,
+    "evidence": {
+      "schema": "c1",
+      "column_stats": "c2"
+    }
+  },
+  "vendor_physical": "VendorID"
+}

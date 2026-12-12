@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"ADAPT\",\"mapping_to\":null,\"rationale\":\"The new column is explicitly excluded from revenue by the contract, so it can be safely ignored.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 321,
+   "outputTokens": 74,
+   "totalTokens": 395
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "text": "{\"sql\":\"SELECT\\n  t.PULocationID AS pickup_zone_id,\\n  MAX(z.borough) AS borough,\\n  MAX(z.zone) AS zone,\\n  t.payment_type AS payment_type,\\n  CASE t.payment_type\\n    WHEN 0 THEN 'Flex fare / unspecified'\\n    WHEN 1 THEN 'Credit card'\\n    WHEN 2 THEN 'Cash'\\n    WHEN 3 THEN 'No charge'\\n    WHEN 4 THEN 'Dispute'\\n    WHEN 5 THEN 'Unknown'\\n    WHEN 6 THEN 'Voided trip'\\n  END AS payment_type_label,\\n  COUNT(*)::INTEGER AS trips,\\n  SUM(t.fare_amount) AS fare_revenue,\\n  SUM(t.tip_amount) AS tip_revenue,\\n  SUM(t.fare_amount + t.tip_amount) AS revenue,\\n  SUM(t.total_amount) AS gross_billed,\\n  SUM(CASE WHEN t.fare_amount < 0 OR t.tip_amount < 0 THEN 1 ELSE 0 END)::INTEGER AS negative_amount_trips\\nFROM trips AS t\\nLEFT JOIN zones AS z\\n  ON z.location_id = t.PULocationID\\nWHERE t.tpep_pickup_datetime >= TIMESTAMP '2024-01-01 00:00:00'\\n  AND t.tpep_pickup_datetime < TIMESTAMP '2024-02-01 00:00:00'\\nGROUP BY t.PULocationID, t.payment_type\",\"notes\":\"Aggregates January 2024 trips at the required pickup-zone and payment-type grain while retaining negative amounts and unmatched zones.\"}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 858,
+   "outputTokens": 859,
+   "totalTokens": 1717
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

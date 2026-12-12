@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The source column 'pulocationid' is the same field with only a case difference; its integer type, zero null rate, and mean (166.017884) match the PULocationID baseline exactly.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 559,
+   "outputTokens": 260,
+   "totalTokens": 819
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

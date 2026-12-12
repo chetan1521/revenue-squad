@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column exists with a different case, same type, null rate and mean, so it can be safely mapped.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 412,
+   "outputTokens": 58,
+   "totalTokens": 470
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F3\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"Unknown VendorID values are not part of the revenue grain, so they should be flagged but not stopped.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 307,
+   "outputTokens": 54,
+   "totalTokens": 361
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

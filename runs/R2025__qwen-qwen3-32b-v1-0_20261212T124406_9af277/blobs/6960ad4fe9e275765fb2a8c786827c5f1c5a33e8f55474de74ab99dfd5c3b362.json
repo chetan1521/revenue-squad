@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"verdict\": \"REJECT\",\n  \"concerns\": [\n    \"The 'Unknown' payment type has 1 trip with $0 revenue, which may indicate a data entry or categorization error.\"\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 1105,
+   "outputTokens": 53,
+   "totalTokens": 1158
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

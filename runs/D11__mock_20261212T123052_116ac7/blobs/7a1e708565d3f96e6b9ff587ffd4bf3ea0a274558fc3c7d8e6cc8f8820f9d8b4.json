@@ -1,0 +1,4 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"fare_amt\", \"rationale\": \"closest column name (mock)\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"agrees with rule (mock)\"}]}",
+ "meta": {}
+}

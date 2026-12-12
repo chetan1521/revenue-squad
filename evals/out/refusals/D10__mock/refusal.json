@@ -1,0 +1,13 @@
+{
+  "run_id": "D10__mock_20261212T123051_2a8ba2",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "drift_stop",
+  "reason": "Drift that can't be safely handled: F2 tip_amount null rate 100.00% exceeds 1.00%",
+  "step": "profile",
+  "drift_stop_reasons": [
+    "F2 tip_amount null rate 100.00% exceeds 1.00%"
+  ],
+  "failed_checks": [],
+  "attempts": 0
+}

@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F3\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"VendorID 5 is outside the revenue grain, so the summary can proceed, but the report should flag the unrecognised vendor rows so the finance team can confirm they are excluded correctly.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 459,
+   "outputTokens": 283,
+   "totalTokens": 742
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

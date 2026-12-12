@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The column changed from VARCHAR to integer, the cast is lossless, the null rate is 0.0, and the observed mean (1.161271) matches the baseline exactly, so the values are preserved.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 574,
+   "outputTokens": 417,
+   "totalTokens": 991
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

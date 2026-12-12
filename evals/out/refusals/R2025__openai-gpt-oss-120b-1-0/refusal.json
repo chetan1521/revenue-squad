@@ -1,0 +1,13 @@
+{
+  "run_id": "R2025__openai-gpt-oss-120b-1-0_20261212T125622_9af277",
+  "month": "2025-01",
+  "status": "REFUSED",
+  "category": "review_rejected",
+  "reason": "all deterministic checks passed but the model reviewer rejected the output: Queens shows an implausibly high average revenue per trip (~$56) compared to other boroughs, suggesting a possible grouping or allocation error.",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "llm_review"
+  ],
+  "attempts": 1
+}

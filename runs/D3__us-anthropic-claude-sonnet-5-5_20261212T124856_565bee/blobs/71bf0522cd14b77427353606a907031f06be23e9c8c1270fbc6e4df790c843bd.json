@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"fare_amt\", \"rationale\": \"fare_amt is numeric (DOUBLE) with a 0.0 null rate and a mean of 18.175062, which matches the fare_amount baseline exactly, so it is the same data under a new name.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The unrecognised column fare_amt is now used as the fare_amount replacement, so the rename is flagged in the report; the rule action is WARN and I am not loosening it.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 677,
+   "outputTokens": 489,
+   "totalTokens": 1166
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

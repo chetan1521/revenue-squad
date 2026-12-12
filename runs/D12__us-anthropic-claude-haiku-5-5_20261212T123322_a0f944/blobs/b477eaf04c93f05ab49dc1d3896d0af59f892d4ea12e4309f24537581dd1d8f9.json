@@ -1,0 +1,15 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Required column tip_amount is missing, and the only candidate, tolls_v2, has a mean of 0.527 against the baseline mean of 3.336, so it cannot be mapped and the revenue total would be unreliable.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new column tolls_v2 is not used by the revenue definition, so the output is unaffected, but its presence is unexpected and should be flagged in the report.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 680,
+   "outputTokens": 370,
+   "totalTokens": 1050
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

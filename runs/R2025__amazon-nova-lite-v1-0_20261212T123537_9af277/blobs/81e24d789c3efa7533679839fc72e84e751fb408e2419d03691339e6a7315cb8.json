@@ -1,0 +1,14 @@
+{
+ "text": "{\"sql\": \"WITH monthly_trips AS (\\n  SELECT\\n    t.PULocationID AS pickup_zone_id,\\n    z.borough,\\n    z.zone,\\n    t.payment_type,\\n    COUNT(*) AS trips,\\n    SUM(t.fare_amount) AS fare_revenue,\\n    SUM(t.tip_amount) AS tip_revenue,\\n    SUM(t.fare_amount + t.tip_amount) AS revenue,\\n    SUM(t.total_amount) AS gross_billed,\\n    SUM(CASE WHEN t.fare_amount < 0 OR t.tip_amount < 0 THEN 1 ELSE 0 END) AS negative_amount_trips\\n  FROM trips t\\n  LEFT JOIN zones z ON z.location_id = t.PULocationID\\n  WHERE t.tpep_pickup_datetime >= '2025-01-01' AND t.tpep_pickup_datetime < '2025-02-01'\\n  GROUP BY t.PULocationID, z.borough, z.zone, t.payment_type\\n)\\nSELECT\\n  pickup_zone_id,\\n  borough,\\n  zone,\\n  payment_type,\\n  CASE payment_type\\n    WHEN 1 THEN 'Credit card'\\n    WHEN 2 THEN 'Cash'\\n    WHEN 3 THEN 'No charge'\\n    WHEN 4 THEN 'Dispute'\\n    WHEN 5 THEN 'Unknown'\\n    WHEN 6 THEN 'Voided trip'\\n    ELSE 'Flex fare / unspecified'\\n  END AS payment_type_label,\\n  trips,\\n  fare_revenue,\\n  tip_revenue,\\n  revenue,\\n  gross_billed,\\n  negative_amount_trips\\nFROM monthly_trips\", \"notes\": \"Added missing columns to the GROUP BY clause\"}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 1113,
+   "outputTokens": 461,
+   "totalTokens": 1574
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

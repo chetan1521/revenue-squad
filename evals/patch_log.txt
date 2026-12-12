@@ -1,0 +1,35 @@
+== amazon.nova-micro-v1:0
+  BAD D1    REFUSED (was REFUSED) att=2 $0.0002 [review_rejected]
+== amazon.nova-lite-v1:0
+  OK  D1    PASS    (was PASS) att=2 $0.0005
+== zai.glm-4.7-flash
+  BAD D1    REFUSED (was PASS) att=3 $0.0008 [repair_exhausted]
+== us.anthropic.claude-haiku-5-5
+  OK  D1    PASS    (was REFUSED) att=1 $0.0016
+== us.openai.gpt-6-luna
+  OK  D1    PASS    (was PASS) att=1 $0.0008
+== openai.gpt-oss-120b-1:0
+  OK  D1    PASS    (was PASS) att=1 $0.0016
+== qwen.qwen3-32b-v1:0
+  OK  D1    PASS    (was PASS) att=2 $0.0009
+== us.meta.llama4-scout-17b-instruct-v1:0
+  OK  D1    PASS    (was PASS) att=1 $0.0006
+== mistral.mistral-large-3-675b-instruct
+  BAD D1    REFUSED (was REFUSED) att=1 $0.0019 [review_rejected]
+== us.anthropic.claude-sonnet-5-5
+  OK  D1    PASS    (was PASS) att=1 $0.0244
+report: docs\MODEL_COMPARISON.md  comparison spend $0.2138  total $0.3318
+== amazon.nova-micro-v1:0
+  BAD R2024 REFUSED (was REFUSED) att=2 $0.0002 [review_rejected]
+  BAD D3    REFUSED (was REFUSED) att=3 $0.0003 [review_rejected]
+  BAD D7    REFUSED (was REFUSED) att=3 $0.0003 [review_rejected]
+report: docs\MODEL_COMPARISON.md  comparison spend $0.2136  total $0.3326
+== mistral.mistral-large-3-675b-instruct
+  BAD R2024 REFUSED (was REFUSED) att=1 $0.0016 [review_rejected]
+  BAD R2025 REFUSED (was REFUSED) att=1 $0.0022 [review_rejected]
+  BAD D3    REFUSED (was REFUSED) att=1 $0.0021 [review_rejected]
+  BAD D7    REFUSED (was REFUSED) att=1 $0.0019 [review_rejected]
+report: docs\MODEL_COMPARISON.md  comparison spend $0.2017  total $0.3404
+== openai.gpt-oss-120b-1:0
+  BAD R2025 REFUSED (was REFUSED) att=1 $0.0017 [review_rejected]
+report: docs\MODEL_COMPARISON.md  comparison spend $0.2007  total $0.3421

@@ -1,0 +1,52 @@
+{
+  "run_id": "2022-03_20261212T165734_b8b635",
+  "month": "2022-03",
+  "label": "2022-03",
+  "model_id": "us.anthropic.claude-haiku-5-5",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 21.15,
+  "refusal": {
+    "category": "review_rejected",
+    "step": "retry_gate",
+    "reason": "all deterministic checks passed but the model reviewer rejected the output: Payment type 4 (Dispute) has negative total revenue (-87,167.37 across 15,622 trips, or -5.58 per trip), which is implausible under a fare_amount + tip_amount definition and suggests a sign or refund-netting error.; Payment type 3 (No charge) shows positive revenue of 87,262.54 (5.60 per trip), which is inconsistent with a no-charge label under the stated definition."
+  },
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      6,
+      20
+    ],
+    "llm_calls": [
+      3,
+      15
+    ],
+    "tokens": [
+      5451,
+      120000
+    ],
+    "cost_usd": [
+      0.001835,
+      0.5
+    ],
+    "wall_seconds": [
+      21.2,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "b8b63566178c65da758cc292338ebc308534eb57607085fc67b2c939ae6035e3",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "refusals/2022-03"
+  }
+}

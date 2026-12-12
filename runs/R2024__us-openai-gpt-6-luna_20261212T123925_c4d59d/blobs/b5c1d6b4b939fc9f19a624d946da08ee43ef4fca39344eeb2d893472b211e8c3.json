@@ -1,0 +1,16 @@
+{
+ "text": "{\"verdict\":\"REJECT\",\"concerns\":[\"Trip counts do not reconcile across breakdowns: payment types total 2,964,606 trips, while boroughs total 2,963,606.\"]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 885,
+   "outputTokens": 595,
+   "totalTokens": 1480
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

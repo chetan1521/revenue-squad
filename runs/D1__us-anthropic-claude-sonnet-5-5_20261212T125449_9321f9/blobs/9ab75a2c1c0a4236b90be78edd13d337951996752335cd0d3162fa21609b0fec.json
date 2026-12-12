@@ -1,0 +1,20 @@
+{
+ "columns": [
+  "mean_fare_amount",
+  "nulls_fare_amount",
+  "mean_tip_amount",
+  "nulls_tip_amount",
+  "mean_total_amount",
+  "nulls_total_amount"
+ ],
+ "rows": [
+  [
+   18.175061916790156,
+   0,
+   3.335870015893935,
+   0,
+   26.80150477092338,
+   0
+  ]
+ ]
+}

@@ -7,10 +7,9 @@ data/raw/*.parquet
 data/raw/*.csv
 data/scenarios/
 
-# run state (committed examples live in traces/)
-runs/
+# run state: checkpoints stay local; runs/ and refusals/ are committed as evidence
 state/
-refusals/
+runs/*-mock_*/
 
 # spend ledger is local; the summary is committed in docs/
 .spend/
@@ -22,9 +21,9 @@ __pycache__/
 .venv/
 *.egg-info/
 
-# eval run copies (results and reports are committed in evals/results and docs/)
-evals/out/
-evals/*_log.txt
+# eval: superseded copies are noise; current outputs, refusals and logs are committed
+evals/out/outputs/_superseded/
+evals/out/refusals/_superseded/
 
 # older results moved aside by the publish gate; offline mock runs
 outputs/_superseded/
@@ -39,3 +38,4 @@ Thumbs.db
 *.tmp
 *.log
 !traces/*/run.log
+!runs/*/run.log

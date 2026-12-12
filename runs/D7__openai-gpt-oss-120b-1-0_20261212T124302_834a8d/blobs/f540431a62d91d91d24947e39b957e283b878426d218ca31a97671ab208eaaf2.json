@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": null,\n      \"rationale\": \"VARCHAR values can be losslessly cast to the expected INTEGER type\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 365,
+   "outputTokens": 175,
+   "totalTokens": 540
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

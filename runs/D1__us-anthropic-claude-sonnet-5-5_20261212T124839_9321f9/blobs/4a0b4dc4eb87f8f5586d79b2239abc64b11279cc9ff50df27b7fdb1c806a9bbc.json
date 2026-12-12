@@ -1,0 +1,15 @@
+{
+ "text": "{\"sql\": \"WITH z AS (SELECT location_id, min(borough) AS borough, min(zone) AS zone FROM zones GROUP BY location_id) SELECT t.PULocationID::INTEGER AS pickup_zone_id, z.borough AS borough, z.zone AS zone, t.payment_type::INTEGER AS payment_type, CASE t.payment_type WHEN 0 THEN 'Flex fare / unspecified' WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' END AS payment_type_label, CAST(count(*) AS INTEGER) AS trips, CAST(round(coalesce(sum(t.fare_amount),0),2) AS DECIMAL(18,2)) AS fare_revenue, CAST(round(coalesce(sum(t.tip_amount),0),2) AS DECIMAL(18,2)) AS tip_revenue, CAST(round(coalesce(sum(t.fare_amount),0) + coalesce(sum(t.tip_amount),0),2) AS DECIMAL(18,2)) AS revenue, CAST(round(coalesce(sum(t.total_amount),0),2) AS DECIMAL(18,2)) AS gross_billed, CAST(count(*) FILTER (WHERE t.fare_amount < 0 OR t.tip_amount < 0) AS INTEGER) AS negative_amount_trips FROM trips t LEFT JOIN z ON z.location_id = t.PULocationID WHERE t.tpep_pickup_datetime >= TIMESTAMP '2024-01-01 00:00:00' AND t.tpep_pickup_datetime < TIMESTAMP '2024-02-01 00:00:00' GROUP BY t.PULocationID, z.borough, z.zone, t.payment_type ORDER BY pickup_zone_id, payment_type\", \"notes\": \"Filters to January 2024 pickups, LEFT JOINs a de-duplicated zones table to avoid fan-out, and aggregates revenue as fare+tip with total_amount as gross_billed and negative-amount trip counts.\"}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 918,
+   "outputTokens": 1075,
+   "totalTokens": 1993
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

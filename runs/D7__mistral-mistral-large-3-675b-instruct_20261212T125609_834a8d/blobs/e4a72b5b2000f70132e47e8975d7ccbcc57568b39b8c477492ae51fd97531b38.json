@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": null,\n      \"rationale\": \"The VARCHAR 'payment_type' column losslessly casts to INTEGER and matches baseline stats.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 417,
+   "outputTokens": 70,
+   "totalTokens": 487
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

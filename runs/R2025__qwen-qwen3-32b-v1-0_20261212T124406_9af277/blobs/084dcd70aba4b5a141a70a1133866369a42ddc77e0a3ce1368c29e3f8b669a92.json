@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F3\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"Unknown VendorID values indicate data inconsistency but do not affect the revenue grain directly.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 315,
+   "outputTokens": 53,
+   "totalTokens": 368
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

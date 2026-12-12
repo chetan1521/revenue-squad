@@ -1,0 +1,14 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"fare_amt\",\n      \"rationale\": \"The candidate column 'fare_amt' matches the type, null rate, and mean of the missing column 'fare_amount'.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new column 'fare_amt' is not used by the revenue definition and should be flagged for further review.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 494,
+   "outputTokens": 135,
+   "totalTokens": 629
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

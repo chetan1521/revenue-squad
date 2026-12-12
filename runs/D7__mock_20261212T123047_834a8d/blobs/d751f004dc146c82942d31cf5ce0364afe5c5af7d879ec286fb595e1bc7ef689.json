@@ -1,0 +1,4 @@
+{
+ "text": "{\"sql\": \"WITH t AS (\\n  SELECT * FROM trips\\n  WHERE tpep_pickup_datetime >= TIMESTAMP '2024-01-01'\\n    AND tpep_pickup_datetime < TIMESTAMP '2024-01-01' + INTERVAL 1 MONTH\\n)\\nSELECT\\n  t.PULocationID AS pickup_zone_id,\\n  z.borough,\\n  z.zone,\\n  t.payment_type,\\n  CASE t.payment_type WHEN 0 THEN 'Flex fare / unspecified' WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' END AS payment_type_label,\\n  count(*) AS trips,\\n  sum(t.fare_amount) AS fare_revenue,\\n  sum(t.tip_amount) AS tip_revenue,\\n  sum(t.fare_amount + t.tip_amount) AS revenue,\\n  sum(t.total_amount) AS gross_billed,\\n  count(*) FILTER (WHERE t.fare_amount < 0 OR t.tip_amount < 0) AS negative_amount_trips\\nFROM t\\nLEFT JOIN zones z ON z.location_id = t.PULocationID\\nGROUP BY ALL\\nORDER BY pickup_zone_id, payment_type\", \"notes\": \"reference query (mock)\"}",
+ "meta": {}
+}

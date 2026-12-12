@@ -1,0 +1,71 @@
+{
+  "run_id": "D7__us-meta-llama4-scout-17b-instruct-v1-0_20261212T124554_834a8d",
+  "month": "2024-01",
+  "label": "D7__us-meta-llama4-scout-17b-instruct-v1-0",
+  "model_id": "us.meta.llama4-scout-17b-instruct-v1:0",
+  "status": "PASS",
+  "resumed": false,
+  "duration_s": 8.89,
+  "refusal": null,
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      5,
+      20
+    ],
+    "llm_calls": [
+      3,
+      15
+    ],
+    "tokens": [
+      2266,
+      120000
+    ],
+    "cost_usd": [
+      0.000611,
+      0.5
+    ],
+    "wall_seconds": [
+      8.9,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 8,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "834a8dc4ee700276d59b70d362e3b10ac46313d54de9267ffd4ff183e10c74c0",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "output_dir": "evals/out/outputs/D7__us-meta-llama4-scout-17b-instruct-v1-0",
+    "gates": [
+      {
+        "gate": "drift_decision_allows",
+        "pass": true
+      },
+      {
+        "gate": "verifier_accepted",
+        "pass": true
+      },
+      {
+        "gate": "verdict_is_for_this_output",
+        "pass": true
+      },
+      {
+        "gate": "all_required_checks_ran",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "gate": "inputs_unchanged",
+        "pass": true
+      }
+    ]
+  }
+}

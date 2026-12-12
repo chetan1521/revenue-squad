@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The column is present and the VARCHAR-to-INTEGER cast is reported as lossless, so the data can be handled without a column mapping; the cast should still be checked against the payment code values.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 467,
+   "outputTokens": 493,
+   "totalTokens": 960
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

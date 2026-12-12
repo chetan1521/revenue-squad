@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F3\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"VendorID value 7 is outside the known set, but vendor is not part of the revenue grain, so the revenue total is unaffected; proceed and flag the unknown value in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 459,
+   "outputTokens": 242,
+   "totalTokens": 701
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

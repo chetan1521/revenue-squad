@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"No candidate column matches the baseline type, null rate, and mean for 'tip_amount'.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"INFO\",\n      \"mapping_to\": null,\n      \"rationale\": \"New column 'tolls_v2' is not used in revenue definition and poses no risk.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 495,
+   "outputTokens": 125,
+   "totalTokens": 620
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

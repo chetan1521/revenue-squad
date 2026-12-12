@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column exists with a different case, adapting to match the source.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 329,
+   "outputTokens": 49,
+   "totalTokens": 378
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

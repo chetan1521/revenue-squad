@@ -1,0 +1,11 @@
+{
+  "run_id": "R2025__us-meta-llama4-scout-17b-instruct-v1-0_20261212T124524_9af277",
+  "month": "2025-01",
+  "status": "REFUSED",
+  "category": "invalid_model_output",
+  "reason": "profiler/drift_analysis (prompt 18923bca58f0): invalid output after 2 attempt(s): no JSON object found in the reply",
+  "step": "profile",
+  "drift_stop_reasons": [],
+  "failed_checks": [],
+  "attempts": 0
+}

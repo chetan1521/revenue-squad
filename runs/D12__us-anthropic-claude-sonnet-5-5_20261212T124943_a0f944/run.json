@@ -1,0 +1,50 @@
+{
+  "run_id": "D12__us-anthropic-claude-sonnet-5-5_20261212T124943_a0f944",
+  "month": "2024-01",
+  "label": "D12__us-anthropic-claude-sonnet-5-5",
+  "model_id": "us.anthropic.claude-sonnet-5-5",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 4.15,
+  "refusal": {
+    "category": "drift_stop",
+    "step": "profile",
+    "reason": "Drift that can't be safely handled: F1 required column 'tip_amount' missing; unrecognised columns present: ['tolls_v2']"
+  },
+  "attempts": 0,
+  "budget": {
+    "steps": [
+      3,
+      20
+    ],
+    "llm_calls": [
+      1,
+      15
+    ],
+    "tokens": [
+      879,
+      120000
+    ],
+    "cost_usd": [
+      0.003685,
+      0.5
+    ],
+    "wall_seconds": [
+      4.2,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 2
+    }
+  },
+  "input_hashes": {
+    "source": "a0f944ea51bd3edcfa1e6932ef07eb56c8948720034cbc58b46ede955aa379e1",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D12__us-anthropic-claude-sonnet-5-5"
+  }
+}

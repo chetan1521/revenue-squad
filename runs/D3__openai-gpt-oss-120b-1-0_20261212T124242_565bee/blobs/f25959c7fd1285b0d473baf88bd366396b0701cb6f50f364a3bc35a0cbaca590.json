@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"fare_amt\",\n      \"rationale\": \"candidate column matches baseline type, null rate, and mean\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"unrecognised column not used in revenue definition\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 513,
+   "outputTokens": 279,
+   "totalTokens": 792
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

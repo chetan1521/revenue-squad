@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Unknown payment type may lead to incorrect revenue summary.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 340,
+   "outputTokens": 41,
+   "totalTokens": 381
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"The missing 'tip_amount' column cannot be mapped to 'tolls_v2' as their means and ranges differ significantly.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new 'tolls_v2' column is not used in the revenue definition and can be flagged as a warning.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 484,
+   "outputTokens": 112,
+   "totalTokens": 596
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

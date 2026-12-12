@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"ADAPT\",\"mapping_to\":null,\"rationale\":\"The required column is present with only a case difference, so it can be handled safely.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 300,
+   "outputTokens": 82,
+   "totalTokens": 382
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

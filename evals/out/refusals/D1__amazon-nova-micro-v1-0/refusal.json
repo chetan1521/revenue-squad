@@ -1,0 +1,13 @@
+{
+  "run_id": "D1__amazon-nova-micro-v1-0_20261212T125319_9321f9",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "review_rejected",
+  "reason": "all deterministic checks passed but the model reviewer rejected the output: The revenue per trip for 'Flex fare / unspecified' is significantly higher than typical taxi fares, suggesting an issue with the data.",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "llm_review"
+  ],
+  "attempts": 2
+}

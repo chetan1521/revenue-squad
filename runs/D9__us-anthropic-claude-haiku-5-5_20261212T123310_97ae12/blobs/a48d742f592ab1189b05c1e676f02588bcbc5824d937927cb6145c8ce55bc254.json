@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F2\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Nearly a quarter of rows (23.07%) are exact duplicates, so revenue totals would likely be inflated and cannot be trusted without investigation.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 448,
+   "outputTokens": 169,
+   "totalTokens": 617
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

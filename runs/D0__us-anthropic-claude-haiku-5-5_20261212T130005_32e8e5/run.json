@@ -1,0 +1,71 @@
+{
+  "run_id": "D0__us-anthropic-claude-haiku-5-5_20261212T130005_32e8e5",
+  "month": "2024-01",
+  "label": "D0__us-anthropic-claude-haiku-5-5",
+  "model_id": "us.anthropic.claude-haiku-5-5",
+  "status": "PASS",
+  "resumed": false,
+  "duration_s": 12.53,
+  "refusal": null,
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      5,
+      20
+    ],
+    "llm_calls": [
+      2,
+      15
+    ],
+    "tokens": [
+      4374,
+      120000
+    ],
+    "cost_usd": [
+      0.001469,
+      0.5
+    ],
+    "wall_seconds": [
+      12.5,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "32e8e561ff00b43853ed91074b955cfae2a03c76a37403da5b0fbd1e4a2b734d",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "output_dir": "evals/out/outputs/D0__us-anthropic-claude-haiku-5-5",
+    "gates": [
+      {
+        "gate": "drift_decision_allows",
+        "pass": true
+      },
+      {
+        "gate": "verifier_accepted",
+        "pass": true
+      },
+      {
+        "gate": "verdict_is_for_this_output",
+        "pass": true
+      },
+      {
+        "gate": "all_required_checks_ran",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "gate": "inputs_unchanged",
+        "pass": true
+      }
+    ]
+  }
+}

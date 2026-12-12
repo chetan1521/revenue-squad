@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"The only candidate, tolls_v2, has a mean of 0.527 against the tip_amount baseline of 3.336, and it also has negative values, so it is not the same data and mapping it would silently distort revenue.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"tolls_v2 is a new column that the revenue definition does not use, so it is flagged in the report; the rule action is WARN and I am not loosening it.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 680,
+   "outputTokens": 199,
+   "totalTokens": 879
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

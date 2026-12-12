@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column name case differs but type, null rate, and mean match the baseline exactly.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 424,
+   "outputTokens": 63,
+   "totalTokens": 487
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

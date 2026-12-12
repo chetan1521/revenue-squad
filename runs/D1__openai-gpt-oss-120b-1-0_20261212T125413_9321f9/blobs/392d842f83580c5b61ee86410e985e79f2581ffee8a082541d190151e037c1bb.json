@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"sql\": \"WITH filtered AS (\\n    SELECT *\\n    FROM trips\\n    WHERE tpep_pickup_datetime >= TIMESTAMP '2024-01-01'\\n      AND tpep_pickup_datetime < TIMESTAMP '2024-02-01'\\n),\\n labeled AS (\\n    SELECT f.*, \\n           CASE f.payment_type\\n               WHEN 0 THEN 'Flex fare / unspecified'\\n               WHEN 1 THEN 'Credit card'\\n               WHEN 2 THEN 'Cash'\\n               WHEN 3 THEN 'No charge'\\n               WHEN 4 THEN 'Dispute'\\n               WHEN 5 THEN 'Unknown'\\n               WHEN 6 THEN 'Voided trip'\\n               ELSE 'Other'\\n           END AS payment_type_label\\n    FROM filtered f\\n)\\nSELECT\\n    l.PULocationID AS pickup_zone_id,\\n    z.borough,\\n    z.zone,\\n    l.payment_type,\\n    l.payment_type_label,\\n    COUNT(*) AS trips,\\n    SUM(l.fare_amount) AS fare_revenue,\\n    SUM(l.tip_amount) AS tip_revenue,\\n    SUM(l.fare_amount + l.tip_amount) AS revenue,\\n    SUM(l.total_amount) AS gross_billed,\\n    SUM(CASE WHEN l.fare_amount < 0 OR l.tip_amount < 0 THEN 1 ELSE 0 END) AS negative_amount_trips\\nFROM labeled l\\nLEFT JOIN zones z ON z.location_id = l.PULocationID\\nGROUP BY l.PULocationID, z.borough, z.zone, l.payment_type, l.payment_type_label\\nORDER BY pickup_zone_id, payment_type;\",\n  \"notes\": \"Aggregates monthly trips by zone and payment type, keeping negatives and unknown zones.\"\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 587,
+   "outputTokens": 1253,
+   "totalTokens": 1840
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

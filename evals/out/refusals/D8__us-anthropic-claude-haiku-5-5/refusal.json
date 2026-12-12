@@ -1,0 +1,13 @@
+{
+  "run_id": "D8__us-anthropic-claude-haiku-5-5_20261212T130127_19d675",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "drift_stop",
+  "reason": "Drift that can't be safely handled: F1 296405 rows (10.00%) outside the target month exceed the threshold",
+  "step": "profile",
+  "drift_stop_reasons": [
+    "F1 296405 rows (10.00%) outside the target month exceed the threshold"
+  ],
+  "failed_checks": [],
+  "attempts": 0
+}

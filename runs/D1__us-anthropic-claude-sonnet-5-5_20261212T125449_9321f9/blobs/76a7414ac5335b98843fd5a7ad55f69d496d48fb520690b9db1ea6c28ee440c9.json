@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column differs only in case, and its type (integer), null rate (0.0) and mean (166.017884) exactly match the baseline, so it is the same data.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 559,
+   "outputTokens": 101,
+   "totalTokens": 660
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "D11__mock_20261212T123052_116ac7",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "drift_stop",
+  "reason": "Drift that can't be safely handled: F1 required column 'fare_amount' missing; unrecognised columns present: ['fare_amt']",
+  "step": "profile",
+  "drift_stop_reasons": [
+    "F1 required column 'fare_amount' missing; unrecognised columns present: ['fare_amt']"
+  ],
+  "failed_checks": [],
+  "attempts": 0
+}

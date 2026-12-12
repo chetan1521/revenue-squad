@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"verdict\": \"REJECT\",\n  \"concerns\": [\n    \"\\\"No charge\\\" payment type shows non-zero revenue per trip ($4.52) despite the revenue definition (fare + tip) implying zero revenue for no‑charge trips.\"\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 995,
+   "outputTokens": 872,
+   "totalTokens": 1867
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

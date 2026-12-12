@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [\n    {\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"tolls_v2\", \"rationale\": \"tip_amount missing but tolls_v2 has matching type, null rate and mean\"},\n    {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"new column 'tolls_v2' is not used by revenue definition but does not interfere\"}\n]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 487,
+   "outputTokens": 100,
+   "totalTokens": 587
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

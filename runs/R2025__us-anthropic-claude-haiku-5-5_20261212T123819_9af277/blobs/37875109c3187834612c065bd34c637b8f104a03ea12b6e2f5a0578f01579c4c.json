@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new column cbd_congestion_fee is excluded from revenue by contract, so it can be ignored, but the report should flag the schema change so the finance team knows it was present.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 490,
+   "outputTokens": 419,
+   "totalTokens": 909
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

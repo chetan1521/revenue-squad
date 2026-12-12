@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F3\",\"action\":\"WARN\",\"mapping_to\":null,\"rationale\":\"VendorID 7 is unknown, but VendorID is not part of the revenue grain, so flag the variation without changing the calculation.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 299,
+   "outputTokens": 98,
+   "totalTokens": 397
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "text": "```json\n{\"sql\": \"SELECT CAST(t.PULocationID AS INTEGER) AS pickup_zone_id, z.borough AS borough, z.zone AS zone, CAST(t.payment_type AS INTEGER) AS payment_type, CASE CAST(t.payment_type AS INTEGER) WHEN 0 THEN 'Flex fare / unspecified' WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' END AS payment_type_label, CAST(COUNT(*) AS INTEGER) AS trips, SUM(t.fare_amount) AS fare_revenue, SUM(t.tip_amount) AS tip_revenue, SUM(t.fare_amount) + SUM(t.tip_amount) AS revenue, SUM(t.total_amount) AS gross_billed, CAST(SUM(CASE WHEN t.fare_amount < 0 OR t.tip_amount < 0 THEN 1 ELSE 0 END) AS INTEGER) AS negative_amount_trips FROM trips t LEFT JOIN zones z ON z.location_id = t.PULocationID WHERE t.tpep_pickup_datetime >= TIMESTAMP '2024-01-01 00:00:00' AND t.tpep_pickup_datetime < TIMESTAMP '2024-02-01 00:00:00' GROUP BY t.PULocationID, t.payment_type, z.borough, z.zone ORDER BY pickup_zone_id, payment_type;\", \"notes\": \"Filters trips to January 2024 by pickup timestamp, left-joins zones to keep unknown zones, and aggregates fare, tip, revenue (fare+tip), gross billed, and negative-amount trip counts per pickup zone and payment type with the specified labels.\"}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 918,
+   "outputTokens": 1439,
+   "totalTokens": 2357
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

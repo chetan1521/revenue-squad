@@ -1,0 +1,52 @@
+{
+  "run_id": "D7__amazon-nova-micro-v1-0_20261212T123519_834a8d",
+  "month": "2024-01",
+  "label": "D7__amazon-nova-micro-v1-0",
+  "model_id": "amazon.nova-micro-v1:0",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 7.88,
+  "refusal": {
+    "category": "repair_exhausted",
+    "step": "retry_gate",
+    "reason": "verification still failing after 3 build attempts; failed checks: ['llm_review']"
+  },
+  "attempts": 3,
+  "budget": {
+    "steps": [
+      11,
+      20
+    ],
+    "llm_calls": [
+      6,
+      15
+    ],
+    "tokens": [
+      6283,
+      120000
+    ],
+    "cost_usd": [
+      0.000352,
+      0.5
+    ],
+    "wall_seconds": [
+      7.9,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 8,
+      "builder": 3,
+      "verifier": 20
+    }
+  },
+  "input_hashes": {
+    "source": "834a8dc4ee700276d59b70d362e3b10ac46313d54de9267ffd4ff183e10c74c0",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D7__amazon-nova-micro-v1-0"
+  }
+}

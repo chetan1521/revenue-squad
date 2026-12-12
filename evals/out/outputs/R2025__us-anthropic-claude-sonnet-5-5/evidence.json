@@ -1,0 +1,284 @@
+{
+  "run_id": "R2025__us-anthropic-claude-sonnet-5-5_20261212T124821_9af277",
+  "month": "2025-01",
+  "model_id": "us.anthropic.claude-sonnet-5-5",
+  "revenue_definition": "fare_amount + tip_amount",
+  "totals": {
+    "trips": 3475204,
+    "revenue": 69648640.38,
+    "fare_revenue": 59362716.98,
+    "tip_revenue": 10285923.4,
+    "gross_billed": 89004415.5
+  },
+  "verifier_checks": [
+    {
+      "name": "output_columns",
+      "category": "schema",
+      "passed": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "detail": "",
+      "evidence": [
+        "c9"
+      ]
+    },
+    {
+      "name": "grain_unique",
+      "category": "grain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "trip_count_conservation",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 3475204,
+      "actual": 3475204,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "fare_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 59362716.98,
+      "actual": 59362716.98,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "tip_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 10285923.4,
+      "actual": 10285923.4,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 69648640.38,
+      "actual": 69648640.38,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_row_identity",
+      "category": "formula",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "gross_billed_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 89004415.5,
+      "actual": 89004415.5,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "negative_trips_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 144118,
+      "actual": 144118,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "no_nulls",
+      "category": "completeness",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "per_payment_type",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "payment types whose trips or revenue differ",
+      "evidence": [
+        "c12"
+      ]
+    },
+    {
+      "name": "per_zone_trips",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "zones whose trip counts differ",
+      "evidence": [
+        "c13"
+      ]
+    },
+    {
+      "name": "zone_integrity",
+      "category": "referential",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c14"
+      ]
+    },
+    {
+      "name": "payment_labels",
+      "category": "domain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c15"
+      ]
+    },
+    {
+      "name": "revenue_per_trip_sanity",
+      "category": "plausibility",
+      "passed": true,
+      "expected": [
+        5.0,
+        100.0
+      ],
+      "actual": 20.0416,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "llm_review",
+      "category": "independent_review",
+      "passed": true,
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "detail": "",
+      "evidence": [
+        "c16",
+        "c17",
+        "c18",
+        "l4"
+      ]
+    }
+  ],
+  "reviewer": {
+    "verdict": "ACCEPT",
+    "concerns": [],
+    "llm_call_id": "l4"
+  },
+  "publish_gates": [
+    {
+      "gate": "drift_decision_allows",
+      "pass": true
+    },
+    {
+      "gate": "verifier_accepted",
+      "pass": true
+    },
+    {
+      "gate": "verdict_is_for_this_output",
+      "pass": true
+    },
+    {
+      "gate": "all_required_checks_ran",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "gate": "inputs_unchanged",
+      "pass": true
+    }
+  ],
+  "drift": {
+    "adaptations": [
+      "F1 column 'cbd_congestion_fee' is new since the baseline; the contract lists it as not part of revenue, so it is excluded by definition"
+    ],
+    "warnings": [
+      "F3 unknown VendorID values [7]; vendor isn't part of the revenue grain"
+    ],
+    "column_map": {
+      "tpep_pickup_datetime": "tpep_pickup_datetime",
+      "PULocationID": "PULocationID",
+      "payment_type": "payment_type",
+      "fare_amount": "fare_amount",
+      "tip_amount": "tip_amount",
+      "total_amount": "total_amount"
+    },
+    "casts": {}
+  },
+  "input_hashes": {
+    "source": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "attempts": 1
+}

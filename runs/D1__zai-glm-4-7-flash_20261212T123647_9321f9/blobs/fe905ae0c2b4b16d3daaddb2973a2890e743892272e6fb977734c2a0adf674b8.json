@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"pulocationid\",\n      \"rationale\": \"Schema case variation is a safe, expected transformation.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 301,
+   "outputTokens": 63,
+   "totalTokens": 364
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

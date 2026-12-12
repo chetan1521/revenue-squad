@@ -1,0 +1,15 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column differs only in case, and its type (integer), null rate (0.0) and mean (166.017884) all match the baseline exactly, so mapping it to the source column is safe.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 559,
+   "outputTokens": 351,
+   "totalTokens": 910
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

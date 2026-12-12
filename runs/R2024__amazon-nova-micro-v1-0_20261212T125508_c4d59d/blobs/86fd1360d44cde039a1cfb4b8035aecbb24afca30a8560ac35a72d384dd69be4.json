@@ -1,0 +1,14 @@
+{
+ "text": "{\"verdict\": \"REJECT\", \"concerns\": [\"The revenue per trip for 'Flex fare / unspecified' is significantly higher than typical taxi fares, suggesting an error in the data.\"]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 1037,
+   "outputTokens": 40,
+   "totalTokens": 1077
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

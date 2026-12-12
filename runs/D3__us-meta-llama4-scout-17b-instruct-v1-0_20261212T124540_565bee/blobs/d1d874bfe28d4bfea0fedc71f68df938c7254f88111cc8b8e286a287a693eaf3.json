@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [\n    {\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"fare_amt\", \"rationale\": \"matching type, null rate, and mean, can safely map\"},\n    {\"finding_id\": \"F2\", \"action\": \"INFO\", \"mapping_to\": null, \"rationale\": \"new column not used by revenue definition, no impact\"}\n]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 480,
+   "outputTokens": 86,
+   "totalTokens": 566
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

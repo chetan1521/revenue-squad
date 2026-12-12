@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F3\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"Unknown VendorID values are present, but the vendor isn't part of the revenue grain, so it should be flagged in the report.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 307,
+   "outputTokens": 78,
+   "totalTokens": 385
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

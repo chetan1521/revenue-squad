@@ -1,0 +1,14 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": null,\n      \"rationale\": \"The type change from VARCHAR to INTEGER can be safely adapted as the observed mean and null rate match the baseline.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 414,
+   "outputTokens": 71,
+   "totalTokens": 485
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

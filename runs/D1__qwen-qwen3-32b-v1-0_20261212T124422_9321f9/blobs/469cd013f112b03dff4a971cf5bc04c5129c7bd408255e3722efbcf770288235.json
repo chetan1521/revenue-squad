@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"verdict\": \"REJECT\",\n  \"concerns\": [\n    \"The revenue per trip for payment type 'Dispute' is implausibly low at $1.38, suggesting potential data misclassification or incorrect revenue attribution.\"\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 1054,
+   "outputTokens": 60,
+   "totalTokens": 1114
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

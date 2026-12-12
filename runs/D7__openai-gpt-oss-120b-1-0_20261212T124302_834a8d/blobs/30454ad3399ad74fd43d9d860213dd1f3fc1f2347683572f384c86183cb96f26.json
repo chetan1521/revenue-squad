@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"sql\": \"WITH filtered AS (\\n  SELECT *\\n  FROM trips\\n  WHERE tpep_pickup_datetime >= TIMESTAMP '2024-01-01 00:00:00'\\n    AND tpep_pickup_datetime < TIMESTAMP '2024-02-01 00:00:00'\\n)\\nSELECT\\n  f.PULocationID AS pickup_zone_id,\\n  z.borough,\\n  z.zone,\\n  f.payment_type,\\n  CASE f.payment_type\\n    WHEN 0 THEN 'Flex fare / unspecified'\\n    WHEN 1 THEN 'Credit card'\\n    WHEN 2 THEN 'Cash'\\n    WHEN 3 THEN 'No charge'\\n    WHEN 4 THEN 'Dispute'\\n    WHEN 5 THEN 'Unknown'\\n    WHEN 6 THEN 'Voided trip'\\n    ELSE NULL\\n  END AS payment_type_label,\\n  CAST(COUNT(*) AS INTEGER) AS trips,\\n  CAST(SUM(f.fare_amount) AS NUMERIC) AS fare_revenue,\\n  CAST(SUM(f.tip_amount) AS NUMERIC) AS tip_revenue,\\n  CAST(SUM(f.fare_amount + f.tip_amount) AS NUMERIC) AS revenue,\\n  CAST(SUM(f.total_amount) AS NUMERIC) AS gross_billed,\\n  CAST(SUM(CASE WHEN f.fare_amount < 0 OR f.tip_amount < 0 THEN 1 ELSE 0 END) AS INTEGER) AS negative_amount_trips\\nFROM filtered f\\nLEFT JOIN zones z\\n  ON z.location_id = f.PULocationID\\nGROUP BY\\n  f.PULocationID,\\n  z.borough,\\n  z.zone,\\n  f.payment_type\\nORDER BY\\n  f.PULocationID,\\n  f.payment_type;\",\n  \"notes\": \"Ensures correct month filter, explicit casts, and exact payment type labels.\"\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 942,
+   "outputTokens": 1718,
+   "totalTokens": 2660
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new column 'surge_fee' is unrecognised and not part of the revenue definition, so it cannot be verified against the baseline; proceed but flag it in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 467,
+   "outputTokens": 251,
+   "totalTokens": 718
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "evals\run_scenarios.py", line 126, in <module>
+    main()
+  File "evals\run_scenarios.py", line 122, in main
+    print(scorecard_md(a.model, res))
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 250: character maps to <undefined>
+  OK  R2024 expected=PASS    got=PASS    attempts=1 calls=2 $0.0014 13.98s
+  OK  R2025 expected=PASS    got=PASS    attempts=1 calls=4 $0.0021 19.96s
+  OK  D0    expected=PASS    got=PASS    attempts=1 calls=2 $0.0015 12.53s
+  OK  D1    expected=PASS    got=PASS    attempts=1 calls=3 $0.0015 14.22s
+  OK  D2    expected=PASS    got=PASS    attempts=1 calls=3 $0.0014 13.69s
+  OK  D3    expected=PASS    got=PASS    attempts=1 calls=3 $0.0017 15.83s
+  OK  D4    expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0001 3.23s [drift_stop]
+  OK  D5    expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0001 3.38s [drift_stop]
+  OK  D6    expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0002 3.65s [drift_stop]
+  OK  D7    expected=PASS    got=PASS    attempts=1 calls=3 $0.0016 14.81s
+  OK  D8    expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0001 4.03s [drift_stop]
+  OK  D9    expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0001 3.81s [drift_stop]
+  OK  D10   expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0001 3.6s [drift_stop]
+  OK  D11   expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0004 4.63s [drift_stop]
+  OK  D12   expected=REFUSED got=REFUSED attempts=0 calls=1 $0.0002 3.8s [drift_stop]
+saved evals\results\us-anthropic-claude-haiku-5-5.json

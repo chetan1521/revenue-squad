@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"The candidate 'fare_amt' has a mean of 1817.5, which is 100x higher than the required mean of 18.17, indicating a unit mismatch (likely cents vs dollars).\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"The column is present but not used by the revenue definition, requiring manual review.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 455,
+   "outputTokens": 141,
+   "totalTokens": 596
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

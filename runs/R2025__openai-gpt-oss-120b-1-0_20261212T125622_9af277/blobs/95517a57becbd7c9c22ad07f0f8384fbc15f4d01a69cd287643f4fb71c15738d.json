@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F3\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"Unexpected VendorID values appear, so flag the issue but continue processing.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 363,
+   "outputTokens": 190,
+   "totalTokens": 553
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

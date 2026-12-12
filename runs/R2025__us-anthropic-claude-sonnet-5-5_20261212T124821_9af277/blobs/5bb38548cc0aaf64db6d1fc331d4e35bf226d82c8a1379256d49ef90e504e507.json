@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The new column 'cbd_congestion_fee' is listed in the contract as not part of revenue, so excluding it by definition is safe and leaves the revenue calculation unchanged.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 490,
+   "outputTokens": 106,
+   "totalTokens": 596
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

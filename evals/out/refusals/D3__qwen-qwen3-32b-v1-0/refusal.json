@@ -1,0 +1,13 @@
+{
+  "run_id": "D3__qwen-qwen3-32b-v1-0_20261212T124434_565bee",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "repair_exhausted",
+  "reason": "verification still failing after 3 build attempts; failed checks: ['query_runs']",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "query_runs"
+  ],
+  "attempts": 3
+}

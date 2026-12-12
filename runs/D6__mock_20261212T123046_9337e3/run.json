@@ -1,0 +1,50 @@
+{
+  "run_id": "D6__mock_20261212T123046_9337e3",
+  "month": "2024-01",
+  "label": "D6__mock",
+  "model_id": "mock",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 0.84,
+  "refusal": {
+    "category": "drift_stop",
+    "step": "profile",
+    "reason": "Drift that can't be safely handled: F2 fare_amount mean 1817.51 is 100.00x the baseline (18.18); possible unit or meaning change"
+  },
+  "attempts": 0,
+  "budget": {
+    "steps": [
+      3,
+      20
+    ],
+    "llm_calls": [
+      1,
+      15
+    ],
+    "tokens": [
+      338,
+      120000
+    ],
+    "cost_usd": [
+      0.0,
+      0.5
+    ],
+    "wall_seconds": [
+      0.8,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7
+    }
+  },
+  "input_hashes": {
+    "source": "9337e386509a1b0bd1f9bd93a2a1970ef70e12ffbdbbc1dba97cb3df13002cea",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D6__mock"
+  }
+}

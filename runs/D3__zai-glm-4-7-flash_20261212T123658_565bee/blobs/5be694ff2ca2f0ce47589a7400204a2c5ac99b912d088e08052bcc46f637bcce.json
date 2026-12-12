@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"fare_amt\",\n      \"rationale\": \"The candidate 'fare_amt' matches the missing column's type (DOUBLE), null rate (0.0), and mean (18.175062).\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"INFO\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new column 'fare_amt' is a recognized source column that was successfully mapped to the required 'fare_amount' column.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 453,
+   "outputTokens": 142,
+   "totalTokens": 595
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

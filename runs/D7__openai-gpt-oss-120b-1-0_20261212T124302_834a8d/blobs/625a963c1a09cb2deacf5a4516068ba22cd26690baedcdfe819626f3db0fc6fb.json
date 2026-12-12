@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"verdict\": \"REJECT\",\n  \"concerns\": [\n    \"Queens shows an average revenue per trip (~$58) far higher than Manhattan (~$18) and the overall city average (~$21), which is implausible for typical NYC taxi fares and suggests a grouping or calculation error.\"\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 950,
+   "outputTokens": 828,
+   "totalTokens": 1778
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

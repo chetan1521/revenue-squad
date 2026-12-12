@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"fare_amt\",\n      \"rationale\": \"The candidate column 'fare_amt' matches the missing column's baseline type, null rate, and mean exactly.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"INFO\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new column 'fare_amt' is not used in the revenue definition and poses no risk.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 493,
+   "outputTokens": 131,
+   "totalTokens": 624
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

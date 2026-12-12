@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"sql\": \"\nWITH monthly_trips AS (\n    SELECT\n        t.PULocationID AS pickup_zone_id,\n        z.borough,\n        z.zone,\n        t.payment_type,\n        t.fare_amount,\n        t.tip_amount,\n        t.total_amount,\n        CASE WHEN t.fare_amount < 0 OR t.tip_amount < 0 THEN 1 ELSE 0 END AS negative_amount_flag\n    FROM trips t\n    LEFT JOIN zones z ON z.location_id = t.PULocationID\n    WHERE EXTRACT(YEAR FROM t.tpep_pickup_datetime) = 2024\n      AND EXTRACT(MONTH FROM t.tpep_pickup_datetime) = 1\n)\nSELECT\n    pickup_zone_id,\n    COALESCE(borough, 'Unknown') AS borough,\n    COALESCE(zone, 'Unknown') AS zone,\n    payment_type,\n    CASE payment_type\n        WHEN 0 THEN 'Flex fare / unspecified'\n        WHEN 1 THEN 'Credit card'\n        WHEN 2 THEN 'Cash'\n        WHEN 3 THEN 'No charge'\n        WHEN 4 THEN 'Dispute'\n        WHEN 5 THEN 'Unknown'\n        WHEN 6 THEN 'Voided trip'\n        ELSE 'Unknown'\n    END AS payment_type_label,\n    COUNT(*) AS trips,\n    SUM(fare_amount) AS fare_revenue,\n    SUM(tip_amount) AS tip_revenue,\n    SUM(fare_amount + tip_amount) AS revenue,\n    SUM(total_amount) AS gross_billed,\n    SUM(negative_amount_flag) AS negative_amount_trips\nFROM monthly_trips\nGROUP BY pickup_zone_id, payment_type, borough, zone\nORDER BY pickup_zone_id, payment_type;\n  \",\n  \"notes\": \"Used EXTRACT for precise month filtering and fixed GROUP BY order to match output grain requirements.\"\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 969,
+   "outputTokens": 402,
+   "totalTokens": 1371
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

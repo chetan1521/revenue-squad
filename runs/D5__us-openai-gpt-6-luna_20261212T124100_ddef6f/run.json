@@ -1,0 +1,50 @@
+{
+  "run_id": "D5__us-openai-gpt-6-luna_20261212T124100_ddef6f",
+  "month": "2024-01",
+  "label": "D5__us-openai-gpt-6-luna",
+  "model_id": "us.openai.gpt-6-luna",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 3.41,
+  "refusal": {
+    "category": "drift_stop",
+    "step": "profile",
+    "reason": "Drift that can't be safely handled: F1 payment_type values not in the contract: {'9': 59214} (rows). Money that can't be classified is not reported."
+  },
+  "attempts": 0,
+  "budget": {
+    "steps": [
+      3,
+      20
+    ],
+    "llm_calls": [
+      1,
+      15
+    ],
+    "tokens": [
+      378,
+      120000
+    ],
+    "cost_usd": [
+      7.1e-05,
+      0.5
+    ],
+    "wall_seconds": [
+      3.4,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7
+    }
+  },
+  "input_hashes": {
+    "source": "ddef6f9b0d77f14edf442c27ab25fd1f5295bd55864263b81648287bed90c765",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D5__us-openai-gpt-6-luna"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The new column is explicitly excluded by definition, so it can be safely ignored\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 351,
+   "outputTokens": 48,
+   "totalTokens": 399
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

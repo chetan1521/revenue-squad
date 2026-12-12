@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"verdict\": \"ACCEPT\",\n  \"concerns\": []\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 1105,
+   "outputTokens": 22,
+   "totalTokens": 1127
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

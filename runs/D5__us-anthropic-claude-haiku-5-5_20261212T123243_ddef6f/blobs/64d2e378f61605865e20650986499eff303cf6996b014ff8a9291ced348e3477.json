@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Payment_type code '9' appears on 59,214 rows and is outside the contract, so that revenue cannot be classified and the summary would be silently incomplete.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 469,
+   "outputTokens": 97,
+   "totalTokens": 566
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

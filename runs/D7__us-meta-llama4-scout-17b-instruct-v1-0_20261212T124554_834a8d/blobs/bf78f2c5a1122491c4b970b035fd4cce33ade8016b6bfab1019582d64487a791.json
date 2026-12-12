@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The type change from VARCHAR to integer is lossless, allowing for safe adaptation.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 330,
+   "outputTokens": 47,
+   "totalTokens": 377
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

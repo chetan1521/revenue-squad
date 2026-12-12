@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"59,214 rows have payment_type '9', which is not in the contract, so they cannot be classified and including or excluding them would silently change reported revenue.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 469,
+   "outputTokens": 93,
+   "totalTokens": 562
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

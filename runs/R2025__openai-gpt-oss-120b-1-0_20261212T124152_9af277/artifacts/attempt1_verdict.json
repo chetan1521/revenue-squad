@@ -1,0 +1,230 @@
+{
+  "accept": false,
+  "stage": "verify",
+  "candidate_hash": "fbc96625f8b5fa279494481440994c7aecd06b194b0e4bd775c22ae4e429a7e4",
+  "checks": [
+    {
+      "name": "output_columns",
+      "category": "schema",
+      "passed": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "detail": "",
+      "evidence": [
+        "c9"
+      ]
+    },
+    {
+      "name": "grain_unique",
+      "category": "grain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "trip_count_conservation",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 3475204,
+      "actual": 3475204,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "fare_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 59362716.98,
+      "actual": 59362716.98,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "tip_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 10285923.4,
+      "actual": 10285923.4,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 69648640.38,
+      "actual": 69648640.38,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_row_identity",
+      "category": "formula",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 1e-06,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "gross_billed_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 89004415.5,
+      "actual": 89004415.5,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "negative_trips_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 144118,
+      "actual": 144118,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "no_nulls",
+      "category": "completeness",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "per_payment_type",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "payment types whose trips or revenue differ",
+      "evidence": [
+        "c12"
+      ]
+    },
+    {
+      "name": "per_zone_trips",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "zones whose trip counts differ",
+      "evidence": [
+        "c13"
+      ]
+    },
+    {
+      "name": "zone_integrity",
+      "category": "referential",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c14"
+      ]
+    },
+    {
+      "name": "payment_labels",
+      "category": "domain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c15"
+      ]
+    },
+    {
+      "name": "revenue_per_trip_sanity",
+      "category": "plausibility",
+      "passed": true,
+      "expected": [
+        5.0,
+        100.0
+      ],
+      "actual": 20.0416,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "llm_review",
+      "category": "independent_review",
+      "passed": false,
+      "expected": "ACCEPT",
+      "actual": "REJECT",
+      "detail": "\"No charge\" payment type shows non-zero revenue per trip ($4.52) despite the revenue definition (fare + tip) implying zero revenue for no\u2011charge trips.",
+      "evidence": [
+        "c16",
+        "c17",
+        "c18",
+        "l4"
+      ]
+    }
+  ],
+  "reviewer": {
+    "verdict": "REJECT",
+    "concerns": [
+      "\"No charge\" payment type shows non-zero revenue per trip ($4.52) despite the revenue definition (fare + tip) implying zero revenue for no\u2011charge trips."
+    ],
+    "llm_call_id": "l4"
+  }
+}

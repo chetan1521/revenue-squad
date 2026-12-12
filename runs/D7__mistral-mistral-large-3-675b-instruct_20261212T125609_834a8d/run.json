@@ -1,0 +1,52 @@
+{
+  "run_id": "D7__mistral-mistral-large-3-675b-instruct_20261212T125609_834a8d",
+  "month": "2024-01",
+  "label": "D7__mistral-mistral-large-3-675b-instruct",
+  "model_id": "mistral.mistral-large-3-675b-instruct",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 8.88,
+  "refusal": {
+    "category": "review_rejected",
+    "step": "retry_gate",
+    "reason": "all deterministic checks passed but the model reviewer rejected the output: The 'Flex fare / unspecified' payment type (label 0) has a revenue per trip of $21.56, which is nearly identical to credit card trips ($22.73), suggesting a potential misclassification or grouping error for what should likely be a distinct fare structure.; The 'Dispute' payment type (label 4) has an implausibly low revenue per trip of $1.38, which may indicate incorrect recording or categorization of disputed fares."
+  },
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      6,
+      20
+    ],
+    "llm_calls": [
+      3,
+      15
+    ],
+    "tokens": [
+      2647,
+      120000
+    ],
+    "cost_usd": [
+      0.001933,
+      0.5
+    ],
+    "wall_seconds": [
+      8.9,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 8,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "834a8dc4ee700276d59b70d362e3b10ac46313d54de9267ffd4ff183e10c74c0",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D7__mistral-mistral-large-3-675b-instruct"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"fare_amt\",\n      \"rationale\": \"The missing 'fare_amount' column can be safely mapped to 'fare_amt' as it has a matching numeric type, null rate, and a mean that is within an order of magnitude of the baseline.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new 'fare_amt' column is not used by the revenue definition, but it should be flagged in the report.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 494,
+   "outputTokens": 157,
+   "totalTokens": 651
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"ADAPT\",\"mapping_to\":\"pulocationid\",\"rationale\":\"The case-variant column matches the required column’s type, null rate, and mean exactly.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 384,
+   "outputTokens": 105,
+   "totalTokens": 489
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

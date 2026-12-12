@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"STOP\",\"mapping_to\":null,\"rationale\":\"The candidate has a mean far outside the missing column’s baseline, so it cannot be safely mapped.\"},{\"finding_id\":\"F2\",\"action\":\"WARN\",\"mapping_to\":null,\"rationale\":\"The unrecognised column is not used by the revenue definition, but should be flagged in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 451,
+   "outputTokens": 175,
+   "totalTokens": 626
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

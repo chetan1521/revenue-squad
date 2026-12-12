@@ -1,0 +1,228 @@
+{
+  "accept": true,
+  "stage": "verify",
+  "candidate_hash": "8ac7f5aba4899884b540ab48f757aee066c633a8d43b63035832e4ad02a293a7",
+  "checks": [
+    {
+      "name": "output_columns",
+      "category": "schema",
+      "passed": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "detail": "",
+      "evidence": [
+        "c10"
+      ]
+    },
+    {
+      "name": "grain_unique",
+      "category": "grain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "trip_count_conservation",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 2964606,
+      "actual": 2964606,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "fare_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 53881922.66,
+      "actual": 53881922.66,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "tip_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 9889567.76,
+      "actual": 9889567.76,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "revenue_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 63771490.42,
+      "actual": 63771490.42,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "revenue_row_identity",
+      "category": "formula",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "gross_billed_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 79455941.5,
+      "actual": 79455941.5,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "negative_trips_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 37447,
+      "actual": 37447,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "no_nulls",
+      "category": "completeness",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "per_payment_type",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "payment types whose trips or revenue differ",
+      "evidence": [
+        "c13"
+      ]
+    },
+    {
+      "name": "per_zone_trips",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "zones whose trip counts differ",
+      "evidence": [
+        "c14"
+      ]
+    },
+    {
+      "name": "zone_integrity",
+      "category": "referential",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c15"
+      ]
+    },
+    {
+      "name": "payment_labels",
+      "category": "domain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c16"
+      ]
+    },
+    {
+      "name": "revenue_per_trip_sanity",
+      "category": "plausibility",
+      "passed": true,
+      "expected": [
+        5.0,
+        100.0
+      ],
+      "actual": 21.5109,
+      "detail": "",
+      "evidence": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "name": "llm_review",
+      "category": "independent_review",
+      "passed": true,
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "detail": "",
+      "evidence": [
+        "c17",
+        "c18",
+        "c19",
+        "l3"
+      ]
+    }
+  ],
+  "reviewer": {
+    "verdict": "ACCEPT",
+    "concerns": [],
+    "llm_call_id": "l3"
+  }
+}

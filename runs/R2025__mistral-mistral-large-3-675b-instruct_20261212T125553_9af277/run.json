@@ -1,0 +1,52 @@
+{
+  "run_id": "R2025__mistral-mistral-large-3-675b-instruct_20261212T125553_9af277",
+  "month": "2025-01",
+  "label": "R2025__mistral-mistral-large-3-675b-instruct",
+  "model_id": "mistral.mistral-large-3-675b-instruct",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 10.04,
+  "refusal": {
+    "category": "review_rejected",
+    "step": "retry_gate",
+    "reason": "all deterministic checks passed but the model reviewer rejected the output: Payment type 0 ('Flex fare / unspecified') dominates with 540,149 trips, which is unusually high compared to other payment types and may indicate a grouping or labeling error.; Revenue per trip for payment type 0 ('Flex fare / unspecified') is $15.04, which is lower than credit card ($22.11) but higher than cash ($16.61), suggesting potential misclassification of fares."
+  },
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      6,
+      20
+    ],
+    "llm_calls": [
+      4,
+      15
+    ],
+    "tokens": [
+      3002,
+      120000
+    ],
+    "cost_usd": [
+      0.00217,
+      0.5
+    ],
+    "wall_seconds": [
+      10.1,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/R2025__mistral-mistral-large-3-675b-instruct"
+  }
+}

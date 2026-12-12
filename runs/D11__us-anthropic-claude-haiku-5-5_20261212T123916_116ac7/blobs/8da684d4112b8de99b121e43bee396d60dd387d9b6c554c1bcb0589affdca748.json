@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"The only candidate 'fare_amt' has a mean of 1817.5 against a baseline mean of 18.175, about 100x higher, with an implausible range (-89900 to 500000), so it cannot be mapped to fare_amount and the revenue figure can't be trusted.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new column 'fare_amt' is not used by the revenue definition, but it is the same column flagged in F1 with a suspicious scale, so the report should call this out.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 679,
+   "outputTokens": 503,
+   "totalTokens": 1182
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

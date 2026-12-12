@@ -1,0 +1,50 @@
+{
+  "run_id": "D9__us-anthropic-claude-haiku-5-5_20261212T130131_97ae12",
+  "month": "2024-01",
+  "label": "D9__us-anthropic-claude-haiku-5-5",
+  "model_id": "us.anthropic.claude-haiku-5-5",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 3.81,
+  "refusal": {
+    "category": "drift_stop",
+    "step": "profile",
+    "reason": "Drift that can't be safely handled: F2 889119 fully duplicated rows (23.07%)"
+  },
+  "attempts": 0,
+  "budget": {
+    "steps": [
+      3,
+      20
+    ],
+    "llm_calls": [
+      1,
+      15
+    ],
+    "tokens": [
+      605,
+      120000
+    ],
+    "cost_usd": [
+      0.000136,
+      0.5
+    ],
+    "wall_seconds": [
+      3.8,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7
+    }
+  },
+  "input_hashes": {
+    "source": "97ae1202676008f3eeac3b0427438a1b6a221b109df9a9e9f2b3dd98aa4b225f",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D9__us-anthropic-claude-haiku-5-5"
+  }
+}

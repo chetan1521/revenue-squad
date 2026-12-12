@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"pulocationid\", \"rationale\": \"The column 'PULocationID' was found with a different case as 'pulocationid'; it is safe to adapt by mapping to the source column with the same data.\"}]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 316,
+   "outputTokens": 79,
+   "totalTokens": 395
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

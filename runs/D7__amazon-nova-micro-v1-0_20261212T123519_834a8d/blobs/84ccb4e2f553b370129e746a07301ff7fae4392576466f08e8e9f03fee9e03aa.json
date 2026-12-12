@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": null, \"rationale\": \"The column can be safely cast to the expected integer type without data loss.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 312,
+   "outputTokens": 49,
+   "totalTokens": 361
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

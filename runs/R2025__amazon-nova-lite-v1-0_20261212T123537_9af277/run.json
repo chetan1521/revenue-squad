@@ -1,0 +1,71 @@
+{
+  "run_id": "R2025__amazon-nova-lite-v1-0_20261212T123537_9af277",
+  "month": "2025-01",
+  "label": "R2025__amazon-nova-lite-v1-0",
+  "model_id": "amazon.nova-lite-v1:0",
+  "status": "PASS",
+  "resumed": false,
+  "duration_s": 8.31,
+  "refusal": null,
+  "attempts": 2,
+  "budget": {
+    "steps": [
+      7,
+      20
+    ],
+    "llm_calls": [
+      5,
+      15
+    ],
+    "tokens": [
+      4579,
+      120000
+    ],
+    "cost_usd": [
+      0.00048,
+      0.5
+    ],
+    "wall_seconds": [
+      8.3,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 2,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "output_dir": "evals/out/outputs/R2025__amazon-nova-lite-v1-0",
+    "gates": [
+      {
+        "gate": "drift_decision_allows",
+        "pass": true
+      },
+      {
+        "gate": "verifier_accepted",
+        "pass": true
+      },
+      {
+        "gate": "verdict_is_for_this_output",
+        "pass": true
+      },
+      {
+        "gate": "all_required_checks_ran",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "gate": "inputs_unchanged",
+        "pass": true
+      }
+    ]
+  }
+}

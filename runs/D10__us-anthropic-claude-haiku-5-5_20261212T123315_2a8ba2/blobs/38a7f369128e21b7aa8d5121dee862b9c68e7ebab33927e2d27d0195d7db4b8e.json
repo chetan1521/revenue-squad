@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F2\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"tip_amount is entirely null (100% null rate, far above the 1% baseline tolerance), so tip revenue cannot be computed reliably and the summary would silently understate revenue.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 456,
+   "outputTokens": 105,
+   "totalTokens": 561
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

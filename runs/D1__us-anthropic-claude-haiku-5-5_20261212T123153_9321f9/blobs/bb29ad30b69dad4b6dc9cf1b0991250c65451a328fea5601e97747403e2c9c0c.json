@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The column appears only with different casing ('pulocationid'), but the finding provides no type, null-rate, or mean statistics to confirm it matches the baseline, so I flag it rather than remap it.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 453,
+   "outputTokens": 541,
+   "totalTokens": 994
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

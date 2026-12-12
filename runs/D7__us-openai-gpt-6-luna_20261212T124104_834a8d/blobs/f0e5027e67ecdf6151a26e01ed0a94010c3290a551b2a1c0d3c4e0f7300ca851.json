@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"ADAPT\",\"mapping_to\":null,\"rationale\":\"The payment_type values cast losslessly from VARCHAR to the expected INTEGER type.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 301,
+   "outputTokens": 72,
+   "totalTokens": 373
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

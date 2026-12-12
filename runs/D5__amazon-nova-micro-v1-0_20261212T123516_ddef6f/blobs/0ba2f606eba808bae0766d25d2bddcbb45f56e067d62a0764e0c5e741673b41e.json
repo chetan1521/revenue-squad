@@ -1,0 +1,14 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"Unclassified payment types cannot be trusted and should not be reported.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 324,
+   "outputTokens": 59,
+   "totalTokens": 383
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

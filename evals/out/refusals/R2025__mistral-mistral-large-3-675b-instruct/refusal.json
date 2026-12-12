@@ -1,0 +1,13 @@
+{
+  "run_id": "R2025__mistral-mistral-large-3-675b-instruct_20261212T125553_9af277",
+  "month": "2025-01",
+  "status": "REFUSED",
+  "category": "review_rejected",
+  "reason": "all deterministic checks passed but the model reviewer rejected the output: Payment type 0 ('Flex fare / unspecified') dominates with 540,149 trips, which is unusually high compared to other payment types and may indicate a grouping or labeling error.; Revenue per trip for payment type 0 ('Flex fare / unspecified') is $15.04, which is lower than credit card ($22.11) but higher than cash ($16.61), suggesting potential misclassification of fares.",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "llm_review"
+  ],
+  "attempts": 1
+}

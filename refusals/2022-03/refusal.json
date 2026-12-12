@@ -1,0 +1,13 @@
+{
+  "run_id": "2022-03_20261212T165734_b8b635",
+  "month": "2022-03",
+  "status": "REFUSED",
+  "category": "review_rejected",
+  "reason": "all deterministic checks passed but the model reviewer rejected the output: Payment type 4 (Dispute) has negative total revenue (-87,167.37 across 15,622 trips, or -5.58 per trip), which is implausible under a fare_amount + tip_amount definition and suggests a sign or refund-netting error.; Payment type 3 (No charge) shows positive revenue of 87,262.54 (5.60 per trip), which is inconsistent with a no-charge label under the stated definition.",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "llm_review"
+  ],
+  "attempts": 1
+}

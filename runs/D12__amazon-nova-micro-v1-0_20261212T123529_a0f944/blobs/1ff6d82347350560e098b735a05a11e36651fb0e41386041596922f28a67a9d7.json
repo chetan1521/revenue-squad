@@ -1,0 +1,14 @@
+{
+ "text": "{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"The missing 'tip_amount' column is critical for revenue calculations, and 'tolls_v2' does not match its baseline type, null rate, or mean.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new 'tolls_v2' column does not impact revenue calculations and is flagged as a warning.\"\n    }\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 494,
+   "outputTokens": 140,
+   "totalTokens": 634
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

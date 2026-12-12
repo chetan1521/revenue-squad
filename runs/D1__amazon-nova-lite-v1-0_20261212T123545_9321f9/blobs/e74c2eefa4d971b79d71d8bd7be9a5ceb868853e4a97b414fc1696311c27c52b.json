@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": \"pulocationid\",\n      \"rationale\": \"The required column 'PULocationID' is found with a different case, which is a safe variation to handle.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 305,
+   "outputTokens": 77,
+   "totalTokens": 382
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

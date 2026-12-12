@@ -1,0 +1,283 @@
+{
+  "run_id": "D3__us-anthropic-claude-sonnet-5-5_20261212T124856_565bee",
+  "month": "2024-01",
+  "model_id": "us.anthropic.claude-sonnet-5-5",
+  "revenue_definition": "fare_amount + tip_amount",
+  "totals": {
+    "trips": 2964606,
+    "revenue": 63771490.42,
+    "fare_revenue": 53881922.66,
+    "tip_revenue": 9889567.76,
+    "gross_billed": 79455941.5
+  },
+  "verifier_checks": [
+    {
+      "name": "output_columns",
+      "category": "schema",
+      "passed": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_type_label",
+        "trips",
+        "fare_revenue",
+        "tip_revenue",
+        "revenue",
+        "gross_billed",
+        "negative_amount_trips"
+      ],
+      "detail": "",
+      "evidence": [
+        "c9"
+      ]
+    },
+    {
+      "name": "grain_unique",
+      "category": "grain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "trip_count_conservation",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 2964606,
+      "actual": 2964606,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "fare_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 53881922.66,
+      "actual": 53881922.66,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "tip_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 9889567.76,
+      "actual": 9889567.76,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 63771490.42,
+      "actual": 63771490.42,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "revenue_row_identity",
+      "category": "formula",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "gross_billed_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 79455941.5,
+      "actual": 79455941.5,
+      "detail": "tolerance 0.01",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "negative_trips_total",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 37447,
+      "actual": 37447,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "no_nulls",
+      "category": "completeness",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "per_payment_type",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "payment types whose trips or revenue differ",
+      "evidence": [
+        "c12"
+      ]
+    },
+    {
+      "name": "per_zone_trips",
+      "category": "reconciliation",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "zones whose trip counts differ",
+      "evidence": [
+        "c13"
+      ]
+    },
+    {
+      "name": "zone_integrity",
+      "category": "referential",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c14"
+      ]
+    },
+    {
+      "name": "payment_labels",
+      "category": "domain",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": "",
+      "evidence": [
+        "c15"
+      ]
+    },
+    {
+      "name": "revenue_per_trip_sanity",
+      "category": "plausibility",
+      "passed": true,
+      "expected": [
+        5.0,
+        100.0
+      ],
+      "actual": 21.5109,
+      "detail": "",
+      "evidence": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "name": "llm_review",
+      "category": "independent_review",
+      "passed": true,
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "detail": "",
+      "evidence": [
+        "c16",
+        "c17",
+        "c18",
+        "l3"
+      ]
+    }
+  ],
+  "reviewer": {
+    "verdict": "ACCEPT",
+    "concerns": [],
+    "llm_call_id": "l3"
+  },
+  "publish_gates": [
+    {
+      "gate": "drift_decision_allows",
+      "pass": true
+    },
+    {
+      "gate": "verifier_accepted",
+      "pass": true
+    },
+    {
+      "gate": "verdict_is_for_this_output",
+      "pass": true
+    },
+    {
+      "gate": "all_required_checks_ran",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "gate": "inputs_unchanged",
+      "pass": true
+    }
+  ],
+  "drift": {
+    "adaptations": [
+      "F1 'fare_amt' accepted as 'fare_amount': all gates passed",
+      "F2 used as 'fare_amount' (approved rename)"
+    ],
+    "warnings": [],
+    "column_map": {
+      "tpep_pickup_datetime": "tpep_pickup_datetime",
+      "PULocationID": "PULocationID",
+      "payment_type": "payment_type",
+      "tip_amount": "tip_amount",
+      "total_amount": "total_amount",
+      "fare_amount": "fare_amt"
+    },
+    "casts": {}
+  },
+  "input_hashes": {
+    "source": "565beef1a6d80b0c691a57670b4ca839c711ebb5b5de8855229ef41f4085fa53",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "attempts": 1
+}

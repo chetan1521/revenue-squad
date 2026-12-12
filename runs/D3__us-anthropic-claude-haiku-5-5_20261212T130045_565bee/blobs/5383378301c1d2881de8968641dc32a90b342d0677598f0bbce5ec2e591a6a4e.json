@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"fare_amt\", \"rationale\": \"The candidate fare_amt matches the baseline for fare_amount on type (DOUBLE, numeric), null rate (0.0), and mean (18.175062 exactly), so it is a supported mapping.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"fare_amt is an unrecognised column that the revenue definition does not use, so the report should flag it, and the rename it implies, for review.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 677,
+   "outputTokens": 602,
+   "totalTokens": 1279
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

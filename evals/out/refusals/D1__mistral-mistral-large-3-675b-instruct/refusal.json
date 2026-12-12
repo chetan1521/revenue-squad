@@ -1,0 +1,13 @@
+{
+  "run_id": "D1__mistral-mistral-large-3-675b-instruct_20261212T125442_9321f9",
+  "month": "2024-01",
+  "status": "REFUSED",
+  "category": "review_rejected",
+  "reason": "all deterministic checks passed but the model reviewer rejected the output: The 'Flex fare / unspecified' payment type (label 0) has a revenue per trip of $21.56, which is nearly identical to credit card trips ($22.73), suggesting these trips may be misclassified credit card trips rather than unspecified.; The 'Dispute' payment type (label 4) has an implausibly low revenue per trip of $1.38, which may indicate incorrect revenue calculation or mislabeling of these trips.",
+  "step": "retry_gate",
+  "drift_stop_reasons": [],
+  "failed_checks": [
+    "llm_review"
+  ],
+  "attempts": 1
+}

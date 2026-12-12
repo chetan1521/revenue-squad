@@ -73,6 +73,22 @@ Re-running the same month resumes an unfinished run (kill it mid-way and run aga
 | [repair_loop](traces/repair_loop) | Verifier rejects attempt 1, builder fixes it on attempt 2 |
 | [resume](traces/resume) | Process killed mid-run; re-run resumes without redoing finished steps |
 
+### Evidence you can check
+
+Every run made while building and evaluating this is committed, not just the examples.
+
+| Where | What |
+|---|---|
+| [outputs/](outputs) | Published months: `revenue_by_zone_payment.csv`, `evidence.json` (every check, gate and input hash), `run_summary.md`. 2024-01 and 2025-01 are the deliverables; 2025-06 is an extra unseen month |
+| [refusals/](refusals) | 2022-03, an unseen month correctly refused (disputes recorded as negative reversals of cash trips): `escalation.md`, `refusal.json` |
+| [runs/](runs) | All 150+ runs: `run.log` (readable, step by step: every SQL query and result, every prompt and model reply, every decision), `trace.jsonl`, `blobs/`, `artifacts/` (drift decision, each attempt's SQL, output and verdict). Run ids match those in the docs |
+| [evals/results/](evals/results) | Per-model, per-case results; `patches.json` records cases rerun after harness fixes (old vs new) |
+| [evals/out/](evals/out) | Outputs and escalations for every scenario run |
+| `evals/*_log.txt` | Console logs of the model comparison, reruns and regression |
+| [docs/TESTING_REPORT.md](docs/TESTING_REPORT.md) | Every milestone, every failure and its fix |
+
+Replay any run without re-running it: `python -m squad trace log <run_id>` (add `-v` for full prompts and SQL), or `python -m squad trace why <run_id>`.
+
 ### Model choice ([docs/MODEL_COMPARISON.md](docs/MODEL_COMPARISON.md))
 
 10 Bedrock models, each run end to end on 8 cases (both real months and 6 drift scenarios). **No model ever produced a false pass.** The deterministic verifier and publish gates decide what ships, so model quality shows up only as cost and refusals.

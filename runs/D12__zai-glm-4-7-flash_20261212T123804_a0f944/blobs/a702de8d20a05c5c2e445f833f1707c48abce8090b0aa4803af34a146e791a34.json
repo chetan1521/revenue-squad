@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"STOP\",\n      \"mapping_to\": null,\n      \"rationale\": \"The candidate 'tolls_v2' has a mean of 0.527, which does not match the required 'tip_amount' mean of 3.33587.\"\n    },\n    {\n      \"finding_id\": \"F2\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"The column is unrecognised by the revenue definition, but the rule action is WARN.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 460,
+   "outputTokens": 137,
+   "totalTokens": 597
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"The new column 'surge_fee' is not used by the revenue definition, so it should not change the total, but the unrecognised column is flagged in the report as the rule requires.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 467,
+   "outputTokens": 269,
+   "totalTokens": 736
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

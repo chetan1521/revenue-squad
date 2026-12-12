@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"INFO\",\n      \"mapping_to\": null,\n      \"rationale\": \"The new column 'cbd_congestion_fee' is expected and not part of revenue as per the contract, so it is excluded by definition.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 330,
+   "outputTokens": 80,
+   "totalTokens": 410
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

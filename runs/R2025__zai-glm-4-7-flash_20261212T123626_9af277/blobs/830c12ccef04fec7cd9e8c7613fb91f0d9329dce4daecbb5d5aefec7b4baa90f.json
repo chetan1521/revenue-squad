@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"INFO\",\n      \"mapping_to\": null,\n      \"rationale\": \"The column is new and contractually defined as non-revenue, so it is correctly excluded.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 322,
+   "outputTokens": 68,
+   "totalTokens": 390
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

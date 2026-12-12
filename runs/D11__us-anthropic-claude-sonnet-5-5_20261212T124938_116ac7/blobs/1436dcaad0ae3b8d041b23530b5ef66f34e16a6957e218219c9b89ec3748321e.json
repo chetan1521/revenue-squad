@@ -1,0 +1,14 @@
+{
+ "text": "The candidate fare_amt has a mean of 1817.5, about 100 times the baseline mean of 18.175. Its range runs from -89900 to 500000, which looks like a unit change (cents instead of dollars) or corrupted data. The type and null rate match, but the mean does not, so I won't map it. The required column stays missing, which makes the revenue number untrustworthy, so F1 is STOP.\n\nF2 is the same column reported as new. Its rule action is WARN, and I can't go looser than that. Because F1 is a STOP, I'm keeping F2 at WARN and noting that the column is suspect.\n\n```json\n{\"proposals\": [\n{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"Candidate fare_amt has mean 1817.5 versus baseline 18.18 (about 100x, likely a unit change or corruption) with extreme min/max values, so it cannot safely replace fare_amount and the revenue number can't be trusted.\"},\n{\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"Unrecognised column fare_amt is not used by the revenue definition, but its values are anomalous and it appears to be the renamed fare column, so flag it.\"}\n]}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 679,
+   "outputTokens": 420,
+   "totalTokens": 1099
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

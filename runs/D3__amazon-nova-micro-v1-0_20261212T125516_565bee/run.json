@@ -1,0 +1,52 @@
+{
+  "run_id": "D3__amazon-nova-micro-v1-0_20261212T125516_565bee",
+  "month": "2024-01",
+  "label": "D3__amazon-nova-micro-v1-0",
+  "model_id": "amazon.nova-micro-v1:0",
+  "status": "REFUSED",
+  "resumed": false,
+  "duration_s": 7.65,
+  "refusal": {
+    "category": "review_rejected",
+    "step": "retry_gate",
+    "reason": "all deterministic checks passed but the model reviewer rejected the output: The revenue per trip for 'Flex fare / unspecified' is significantly higher than typical taxi fares, suggesting an issue with the data."
+  },
+  "attempts": 3,
+  "budget": {
+    "steps": [
+      10,
+      20
+    ],
+    "llm_calls": [
+      5,
+      15
+    ],
+    "tokens": [
+      5481,
+      120000
+    ],
+    "cost_usd": [
+      0.000326,
+      0.5
+    ],
+    "wall_seconds": [
+      7.7,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 3,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "565beef1a6d80b0c691a57670b4ca839c711ebb5b5de8855229ef41f4085fa53",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "refusal_dir": "evals/out/refusals/D3__amazon-nova-micro-v1-0"
+  }
+}

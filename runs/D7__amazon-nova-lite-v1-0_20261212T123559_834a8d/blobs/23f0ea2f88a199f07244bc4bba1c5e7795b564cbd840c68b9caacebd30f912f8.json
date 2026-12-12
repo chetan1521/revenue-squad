@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": null,\n      \"rationale\": \"The 'payment_type' column is VARCHAR but expected as INTEGER, however, it can be cast losslessly to INTEGER.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 312,
+   "outputTokens": 79,
+   "totalTokens": 391
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

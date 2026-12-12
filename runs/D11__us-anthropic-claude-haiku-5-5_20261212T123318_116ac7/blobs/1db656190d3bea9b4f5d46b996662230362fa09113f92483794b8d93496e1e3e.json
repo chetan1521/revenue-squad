@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"The candidate 'fare_amt' has a mean of 1817.51 against a baseline mean of 18.18 (about 100x higher), with implausible extremes (min -89900, max 500000), so it does not match the missing 'fare_amount' and the revenue figure cannot be trusted.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"'fare_amt' is an unrecognised column that resembles the required 'fare_amount' and is not used by the revenue definition, so the report should flag it for review.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 679,
+   "outputTokens": 380,
+   "totalTokens": 1059
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

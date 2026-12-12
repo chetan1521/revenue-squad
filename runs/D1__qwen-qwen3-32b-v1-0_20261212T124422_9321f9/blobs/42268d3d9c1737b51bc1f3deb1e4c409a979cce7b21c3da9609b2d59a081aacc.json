@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"sql\": \"WITH filtered_trips AS (SELECT *, (fare_amount + tip_amount) AS revenue FROM trips WHERE DATE(tpep_pickup_datetime) BETWEEN '2024-01-01' AND '2024-01-31'), payment_labels AS (SELECT *, CASE payment_type WHEN 0 THEN 'Flex fare / unspecified' WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' END AS payment_type_label FROM filtered_trips) SELECT z.location_id AS pickup_zone_id, z.borough, z.zone, p.payment_type, p.payment_type_label, COUNT(*) AS trips, SUM(p.fare_amount) AS fare_revenue, SUM(p.tip_amount) AS tip_revenue, SUM(p.revenue) AS revenue, SUM(p.total_amount) AS gross_billed, COUNT(CASE WHEN p.fare_amount < 0 OR p.tip_amount < 0 THEN 1 END) AS negative_amount_trips FROM payment_labels p LEFT JOIN zones z ON z.location_id = p.PULocationID GROUP BY z.location_id, z.borough, z.zone, p.payment_type, p.payment_type_label ORDER BY pickup_zone_id, payment_type;\",\n  \"notes\": \"Query calculates revenue and filters for January 2024, including negative amounts and unknown zones.\"\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 544,
+   "outputTokens": 312,
+   "totalTokens": 856
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

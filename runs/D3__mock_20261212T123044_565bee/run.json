@@ -1,0 +1,71 @@
+{
+  "run_id": "D3__mock_20261212T123044_565bee",
+  "month": "2024-01",
+  "label": "D3__mock",
+  "model_id": "mock",
+  "status": "PASS",
+  "resumed": false,
+  "duration_s": 1.27,
+  "refusal": null,
+  "attempts": 1,
+  "budget": {
+    "steps": [
+      5,
+      20
+    ],
+    "llm_calls": [
+      3,
+      15
+    ],
+    "tokens": [
+      1925,
+      120000
+    ],
+    "cost_usd": [
+      0.0,
+      0.5
+    ],
+    "wall_seconds": [
+      1.3,
+      600
+    ],
+    "sql_calls": {
+      "profiler": 7,
+      "builder": 1,
+      "verifier": 10
+    }
+  },
+  "input_hashes": {
+    "source": "565beef1a6d80b0c691a57670b4ca839c711ebb5b5de8855229ef41f4085fa53",
+    "zones": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "contract": "949ea9fb50591d3571608a0aa632b582e9bfa7ac780b1c6e7f7645e6edbfc866",
+    "baseline": "110223ef3edff4a7c22cffa5fc6b8096fd0dfecdbb1a10c0501803c2bb7f7ffc",
+    "limits": "8929be1b82f8cf9be4c9af7848ae1cacb8945979ba748297f4b22cd30c995e6a"
+  },
+  "outputs": {
+    "output_dir": "evals/out/outputs/D3__mock",
+    "gates": [
+      {
+        "gate": "drift_decision_allows",
+        "pass": true
+      },
+      {
+        "gate": "verifier_accepted",
+        "pass": true
+      },
+      {
+        "gate": "verdict_is_for_this_output",
+        "pass": true
+      },
+      {
+        "gate": "all_required_checks_ran",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "gate": "inputs_unchanged",
+        "pass": true
+      }
+    ]
+  }
+}

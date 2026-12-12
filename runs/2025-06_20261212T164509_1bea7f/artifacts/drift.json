@@ -1,0 +1,316 @@
+{
+  "proceed": true,
+  "decision": {
+    "proceed": true,
+    "decisions": [
+      {
+        "finding_id": "F1",
+        "rule_action": "ADAPT",
+        "proposed_action": "WARN",
+        "final_action": "WARN",
+        "overridden": false,
+        "gates": [],
+        "reason": "tightened by model proposal: [l1] The new column cbd_congestion_fee is documented as excluded from revenue, but it is a schema change, so I am flagging it in the report rather than treating it as routine."
+      },
+      {
+        "finding_id": "F2",
+        "rule_action": "INFO",
+        "proposed_action": null,
+        "final_action": "INFO",
+        "overridden": false,
+        "gates": [],
+        "reason": "contract payment codes not seen in the reference months: [5]"
+      },
+      {
+        "finding_id": "F3",
+        "rule_action": "WARN",
+        "proposed_action": "WARN",
+        "final_action": "WARN",
+        "overridden": false,
+        "gates": [],
+        "reason": "unknown VendorID values [7]; vendor isn't part of the revenue grain"
+      },
+      {
+        "finding_id": "F4",
+        "rule_action": "INFO",
+        "proposed_action": null,
+        "final_action": "INFO",
+        "overridden": false,
+        "gates": [],
+        "reason": "20 rows (0.00%) outside the target month are excluded by the month rule"
+      }
+    ],
+    "column_map": {
+      "tpep_pickup_datetime": "tpep_pickup_datetime",
+      "PULocationID": "PULocationID",
+      "payment_type": "payment_type",
+      "fare_amount": "fare_amount",
+      "tip_amount": "tip_amount",
+      "total_amount": "total_amount"
+    },
+    "casts": {},
+    "stop_reasons": [],
+    "warnings": [
+      "F1 column 'cbd_congestion_fee' is new since the baseline; the contract lists it as not part of revenue, so it is excluded by definition",
+      "F3 unknown VendorID values [7]; vendor isn't part of the revenue grain"
+    ],
+    "adaptations": []
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "schema_new_known",
+      "column": "cbd_congestion_fee",
+      "detail": "column 'cbd_congestion_fee' is new since the baseline; the contract lists it as not part of revenue, so it is excluded by definition",
+      "observed": "DOUBLE",
+      "expected": null,
+      "rule_action": "ADAPT",
+      "candidates": [],
+      "evidence": [
+        "c1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "domain",
+      "column": "payment_type",
+      "detail": "contract payment codes not seen in the reference months: [5]",
+      "observed": [
+        5
+      ],
+      "expected": null,
+      "rule_action": "INFO",
+      "candidates": [],
+      "evidence": [
+        "c3"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "domain",
+      "column": "VendorID",
+      "detail": "unknown VendorID values [7]; vendor isn't part of the revenue grain",
+      "observed": [
+        7
+      ],
+      "expected": [
+        1,
+        2,
+        6
+      ],
+      "rule_action": "WARN",
+      "candidates": [],
+      "evidence": [
+        "c4"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "temporal",
+      "column": "tpep_pickup_datetime",
+      "detail": "20 rows (0.00%) outside the target month are excluded by the month rule",
+      "observed": 5e-06,
+      "expected": 0.01,
+      "rule_action": "INFO",
+      "candidates": [],
+      "evidence": [
+        "c5"
+      ]
+    }
+  ],
+  "profile": {
+    "month": "2025-06",
+    "row_count": 4322960,
+    "columns": {
+      "VendorID": {
+        "name": "VendorID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 1.887364,
+        "min": 1.0,
+        "max": 7.0
+      },
+      "tpep_pickup_datetime": {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "tpep_dropoff_datetime": {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP",
+        "family": "timestamp",
+        "null_rate": 0.0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "passenger_count": {
+        "name": "passenger_count",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.280582,
+        "mean": 1.29827,
+        "min": 0.0,
+        "max": 9.0
+      },
+      "trip_distance": {
+        "name": "trip_distance",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 7.478361,
+        "min": 0.0,
+        "max": 261262.39
+      },
+      "RatecodeID": {
+        "name": "RatecodeID",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.280582,
+        "mean": 2.59921,
+        "min": 1.0,
+        "max": 99.0
+      },
+      "store_and_fwd_flag": {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR",
+        "family": "text",
+        "null_rate": 0.280582,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "PULocationID": {
+        "name": "PULocationID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 160.023811,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "DOLocationID": {
+        "name": "DOLocationID",
+        "type": "INTEGER",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 160.109309,
+        "min": 1.0,
+        "max": 265.0
+      },
+      "payment_type": {
+        "name": "payment_type",
+        "type": "BIGINT",
+        "family": "integer",
+        "null_rate": 0.0,
+        "mean": 0.891266,
+        "min": 0.0,
+        "max": 5.0
+      },
+      "fare_amount": {
+        "name": "fare_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 18.977998,
+        "min": -990.0,
+        "max": 325478.05
+      },
+      "extra": {
+        "name": "extra",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 1.129404,
+        "min": -7.5,
+        "max": 42.46
+      },
+      "mta_tax": {
+        "name": "mta_tax",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.477277,
+        "min": -21.74,
+        "max": 10.5
+      },
+      "tip_amount": {
+        "name": "tip_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 2.752655,
+        "min": -70.07,
+        "max": 960.94
+      },
+      "tolls_amount": {
+        "name": "tolls_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.51002,
+        "min": -109.06,
+        "max": 716.05
+      },
+      "improvement_surcharge": {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.954514,
+        "min": -1.0,
+        "max": 1.0
+      },
+      "total_amount": {
+        "name": "total_amount",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 27.387224,
+        "min": -994.25,
+        "max": 325528.45
+      },
+      "congestion_surcharge": {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.280582,
+        "mean": 2.1816,
+        "min": -2.5,
+        "max": 2.5
+      },
+      "Airport_fee": {
+        "name": "Airport_fee",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.280582,
+        "mean": 0.158841,
+        "min": -1.75,
+        "max": 6.75
+      },
+      "cbd_congestion_fee": {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE",
+        "family": "numeric",
+        "null_rate": 0.0,
+        "mean": 0.533232,
+        "min": -0.75,
+        "max": 1.25
+      }
+    },
+    "payment_type_counts": {},
+    "vendor_ids": [],
+    "out_of_month_rows": null,
+    "duplicate_rows": null,
+    "evidence": {
+      "schema": "c1",
+      "column_stats": "c2"
+    }
+  },
+  "vendor_physical": "VendorID"
+}

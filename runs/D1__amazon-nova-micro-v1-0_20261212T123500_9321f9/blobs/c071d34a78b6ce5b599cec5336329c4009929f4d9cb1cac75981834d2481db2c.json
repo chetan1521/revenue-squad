@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"PULocationID\", \"rationale\": \"The column name differs only in case, which is a common issue and can be handled by mapping to the correct column.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 305,
+   "outputTokens": 61,
+   "totalTokens": 366
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

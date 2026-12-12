@@ -1,0 +1,14 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F3\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"An unknown VendorID value (7) is a domain drift, but vendor is not part of the revenue grain, so the revenue total is unaffected; proceed and flag it in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 459,
+   "outputTokens": 103,
+   "totalTokens": 562
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

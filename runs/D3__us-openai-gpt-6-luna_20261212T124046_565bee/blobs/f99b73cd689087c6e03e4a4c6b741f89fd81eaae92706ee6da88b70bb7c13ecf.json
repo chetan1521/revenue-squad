@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\":[{\"finding_id\":\"F1\",\"action\":\"ADAPT\",\"mapping_to\":\"fare_amt\",\"rationale\":\"fare_amt matches the missing fare_amount baseline in numeric type, zero null rate, and mean.\"},{\"finding_id\":\"F2\",\"action\":\"WARN\",\"mapping_to\":null,\"rationale\":\"fare_amt is unrecognised and not used by the revenue definition, so flag it in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 449,
+   "outputTokens": 164,
+   "totalTokens": 613
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

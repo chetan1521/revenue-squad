@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F3\",\n      \"action\": \"WARN\",\n      \"mapping_to\": null,\n      \"rationale\": \"Unknown VendorID values exist, but the rule action is WARN, indicating the revenue grain is not affected.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 301,
+   "outputTokens": 70,
+   "totalTokens": 371
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

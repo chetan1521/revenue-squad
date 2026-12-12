@@ -1,0 +1,15 @@
+{
+ "text": "{\n  \"verdict\": \"REJECT\",\n  \"concerns\": [\n    \"Queens shows an average revenue per trip of about $58, far higher than Manhattan ($17.6) and other boroughs, suggesting a grouping or calculation error.\"\n  ]\n}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 950,
+   "outputTokens": 314,
+   "totalTokens": 1264
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

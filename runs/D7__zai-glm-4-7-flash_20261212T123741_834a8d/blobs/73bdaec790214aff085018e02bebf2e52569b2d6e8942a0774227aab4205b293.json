@@ -1,0 +1,14 @@
+{
+ "text": "```json\n{\n  \"proposals\": [\n    {\n      \"finding_id\": \"F1\",\n      \"action\": \"ADAPT\",\n      \"mapping_to\": null,\n      \"rationale\": \"The column type change is lossless and safe to handle.\"\n    }\n  ]\n}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 302,
+   "outputTokens": 62,
+   "totalTokens": 364
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "text": "```sql\n{\"sql\": \"WITH filtered_trips AS (\\n    SELECT\\n        tpep_pickup_datetime,\\n        PULocationID AS pickup_zone_id,\\n        payment_type,\\n        fare_amount,\\n        tip_amount,\\n        total_amount\\n    FROM trips\\n    WHERE tpep_pickup_datetime >= '2024-01-01' AND tpep_pickup_datetime < '2024-02-01'\\n),\\nrevenue_stats AS (\\n    SELECT\\n        pickup_zone_id,\\n        payment_type,\\n        COUNT(*) AS trips,\\n        SUM(fare_amount) AS fare_revenue,\\n        SUM(tip_amount) AS tip_revenue,\\n        SUM(total_amount) AS gross_billed,\\n        SUM(CASE WHEN fare_amount < 0 OR tip_amount < 0 THEN 1 ELSE 0 END) AS negative_amount_trips\\n    FROM filtered_trips\\n    GROUP BY pickup_zone_id, payment_type\\n)\\nSELECT\\n    rt.pickup_zone_id,\\n    z.borough,\\n    z.zone,\\n    rt.payment_type,\\n    CASE rt.payment_type\\n        WHEN 0 THEN 'Flex fare / unspecified'\\n        WHEN 1 THEN 'Credit card'\\n        WHEN 2 THEN 'Cash'\\n        WHEN 3 THEN 'No charge'\\n        WHEN 4 THEN 'Dispute'\\n        WHEN 5 THEN 'Unknown'\\n        WHEN 6 THEN 'Voided trip'\\n        ELSE NULL\\n    END AS payment_type_label,\\n    rt.trips,\\n    rt.fare_revenue,\\n    rt.tip_revenue,\\n    rt.fare_revenue + rt.tip_revenue AS revenue,\\n    rt.gross_billed,\\n    rt.negative_amount_trips\\nFROM revenue_stats rt\\nLEFT JOIN zones z ON z.location_id = rt.pickup_zone_id\\nORDER BY rt.pickup_zone_id, rt.payment_type\", \"notes\": \"Filters trips to January 2024, calculates revenue components, and maps payment types using a CASE statement.\"}\n```",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 527,
+   "outputTokens": 435,
+   "totalTokens": 962
+  },
+  "content_block_types": [
+   "text"
+  ]
+ }
+}

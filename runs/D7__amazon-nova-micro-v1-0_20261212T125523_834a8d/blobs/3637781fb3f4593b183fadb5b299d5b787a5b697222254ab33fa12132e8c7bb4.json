@@ -1,0 +1,16 @@
+{
+ "columns": [
+  "pickup_zone_id",
+  "borough",
+  "zone",
+  "payment_type",
+  "payment_type_label",
+  "trips",
+  "fare_revenue",
+  "tip_revenue",
+  "revenue",
+  "gross_billed",
+  "negative_amount_trips"
+ ],
+ "rows": []
+}

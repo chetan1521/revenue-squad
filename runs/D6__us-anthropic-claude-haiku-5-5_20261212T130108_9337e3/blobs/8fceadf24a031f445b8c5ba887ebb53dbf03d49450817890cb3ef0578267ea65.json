@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F2\", \"action\": \"STOP\", \"mapping_to\": null, \"rationale\": \"fare_amount's mean is exactly 100x the baseline, which points to a cents-versus-dollars unit change, so the revenue totals cannot be trusted without confirmation from the data source.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 471,
+   "outputTokens": 183,
+   "totalTokens": 654
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+OUTCOME: PASS
+  published because every publish gate passed: drift_decision_allows, verifier_accepted, verdict_is_for_this_output, all_required_checks_ran, inputs_unchanged
+  ← verifier: 16/16 checks passed on the final attempt
+    ← trip_count_conservation: expected 3475204 actual 3475204
+        ← c10 [verifier] control totals from source: SELECT count(*) AS trips, sum(fare_amount) AS fare, sum(tip_amount) AS tip, sum(total_amount) AS gross, count(*) FILTER (WHERE fare_amount <
+            result: [[3475204, 59362716.98000443, 10285923.399998117, 89004415.499975, 144118]]
+        ← c11 [verifier] candidate totals: SELECT sum(trips) AS trips, sum(fare_revenue) AS fare, sum(tip_revenue) AS tip, sum(revenue) AS revenue, sum(gross_billed) AS gross, sum(neg
+            result: [[3475204.0, 59362716.98000002, 10285923.400000071, 69648640.3799994, 89004415.49999797, 144118.0, 0, 0, 7.80448317527771e-07]]
+    ← revenue_total: expected 69648640.38 actual 69648640.38
+        ← c10 [verifier] control totals from source: SELECT count(*) AS trips, sum(fare_amount) AS fare, sum(tip_amount) AS tip, sum(total_amount) AS gross, count(*) FILTER (WHERE fare_amount <
+            result: [[3475204, 59362716.98000443, 10285923.399998117, 89004415.499975, 144118]]
+        ← c11 [verifier] candidate totals: SELECT sum(trips) AS trips, sum(fare_revenue) AS fare, sum(tip_revenue) AS tip, sum(revenue) AS revenue, sum(gross_billed) AS gross, sum(neg
+            result: [[3475204.0, 59362716.98000002, 10285923.400000071, 69648640.3799994, 89004415.49999797, 144118.0, 0, 0, 7.80448317527771e-07]]
+    ← llm_review: expected ACCEPT actual ACCEPT
+        ← c16 [verifier] review: totals by payment type: SELECT payment_type, payment_type_label, sum(trips) AS trips, round(sum(revenue), 2) AS revenue, round(sum(revenue) / nullif(sum(trips), 0),
+            result: [[0, 'Flex fare / unspecified', 540149.0, 8123777.02, 15.04], [1, 'Credit card', 2444377.0, 54056367.88, 22.11], [2, 'Cash', 390423.0, 6483309.31, 16.61], [3, 'No charge', 23773.0, 107336.18, 4.52], [4, 'Dispute', 76481.0, 877849.99, 11.48], [5, 'Unknown', 1.0, 0.0, 0.0]]
+        ← c17 [verifier] review: totals by borough: SELECT coalesce(borough, '(none)') AS borough, sum(trips) AS trips, round(sum(revenue), 2) AS revenue FROM candidate GROUP BY 1 ORDER BY rev
+            result: [['Manhattan', 3089258.0, 50823663.99], ['Queens', 294981.0, 16478489.25], ['Brooklyn', 66070.0, 1593629.73], ['Bronx', 14741.0, 412154.59], ['Unknown', 8141.0, 180987.77], ['N/A', 1380.0, 118928.39], ['EWR', 377.0, 34418.49], ['Staten Island', 256.0, 6368.17]]
+        ← c18 [verifier] review: top zones: SELECT zone, borough, sum(trips) AS trips, round(sum(revenue), 2) AS revenue FROM candidate GROUP BY ALL ORDER BY revenue DESC LIMIT 5
+            result: [['JFK Airport', 'Queens', 146135.0, 9414121.37], ['LaGuardia Airport', 'Queens', 89657.0, 5244558.98], ['Midtown Center', 'Manhattan', 169977.0, 2920932.16], ['Times Sq/Theatre District', 'Manhattan', 125829.0, 2435164.24], ['Upper East Side South', 'Manhattan', 163703.0, 2331992.04]]
+        ← l4 [verifier] model call output_review (prompt 89076effd9f8)
+  ← drift F1 handled: WARN — tightened by model proposal: [l1] The new column 'cbd_congestion_fee' is excluded from revenue by contract, so the total is unaffected, but the exclusion should
+  ← drift F3 handled: WARN — unknown VendorID values [7]; vendor isn't part of the revenue grain

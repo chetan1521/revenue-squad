@@ -1,0 +1,40 @@
+{
+ "columns": [
+  "zone",
+  "borough",
+  "trips",
+  "revenue"
+ ],
+ "rows": [
+  [
+   "JFK Airport",
+   "Queens",
+   145240.0,
+   9915044.33
+  ],
+  [
+   "LaGuardia Airport",
+   "Queens",
+   89530.0,
+   4488334.48
+  ],
+  [
+   "Midtown Center",
+   "Manhattan",
+   143469.0,
+   2623288.9
+  ],
+  [
+   "Times Sq/Theatre District",
+   "Manhattan",
+   106324.0,
+   2215668.14
+  ],
+  [
+   "Upper East Side South",
+   "Manhattan",
+   142707.0,
+   2107115.88
+  ]
+ ]
+}

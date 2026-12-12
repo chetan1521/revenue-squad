@@ -1,0 +1,15 @@
+{
+ "text": "{\"proposals\": [{\"finding_id\": \"F1\", \"action\": \"ADAPT\", \"mapping_to\": \"fare_amt\", \"rationale\": \"fare_amt is DOUBLE with null rate 0.0 and mean 18.175062, matching the fare_amount baseline on type, null rate and mean; the min of -899 and max of 5000 have no baseline range to compare against, so the mapping should be reviewed.\"}, {\"finding_id\": \"F2\", \"action\": \"WARN\", \"mapping_to\": null, \"rationale\": \"fare_amt is an unrecognised column that is being used in place of fare_amount, so the schema change should be flagged in the report.\"}]}",
+ "meta": {
+  "stopReason": "end_turn",
+  "usage": {
+   "inputTokens": 677,
+   "outputTokens": 583,
+   "totalTokens": 1260
+  },
+  "content_block_types": [
+   "SDK_UNKNOWN_MEMBER",
+   "text"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+# Every budget in one place. Exceeding any of them ends the run in a refusal.
+
+run:
+  max_build_attempts: 3        # builder <-> verifier repair loop
+  max_steps: 20                # orchestrator steps per run
+  max_llm_calls: 15
+  max_tokens_total: 120000     # input + output, per run
+  max_wall_seconds: 600
+  max_invalid_output_reasks: 1 # per model call
+
+sql:
+  query_timeout_seconds: 60
+  max_rows_to_agent: 200       # rows of any result placed in a model's context
+  max_calls_per_agent: 40
+
+llm:
+  default_model: us.anthropic.claude-haiku-5-5
+  temperature: 0.0
+  max_output_tokens: 2000
+  region: us-east-1
+
+spend:
+  hard_cap_usd: 20.0           # never exceeded, across all runs ever
+  working_cap_usd: 15.0        # calls are blocked beyond this, leaving a safety margin
+  per_run_cap_usd: 0.50

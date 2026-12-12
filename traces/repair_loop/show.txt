@@ -1,0 +1,61 @@
+▶ step:ingest
+  ● run.start {"month": "2024-01", "label": "2024-01", "model_id": "us.anthropic.claude-haiku-5-5", "contract_version": 1, "baseline_months": ["2024-01"]}
+■ step:ingest ok 64ms
+▶ step:profile
+  · sql c1 [profiler] read source schema -> 19 rows
+  · sql c2 [profiler] row count and per-column stats -> 1 rows
+  · sql c3 [profiler] payment_type domain -> 5 rows
+  · sql c4 [profiler] vendor domain -> 3 rows
+  · sql c5 [profiler] rows outside target month -> 1 rows
+  · sql c6 [profiler] fully duplicated rows -> 1 rows
+  · sql c7 [profiler] revenue component means after mapping -> 1 rows
+  · finding F1 temporal tpep_pickup_datetime rule=INFO
+  ◆ decision drift_policy: F1 rule=INFO model=None final=INFO
+  ◆ decision drift_overall: proceed=True
+■ step:profile ok 2306ms
+▶ step:build
+  · llm l1 [builder] write_sql attempt 1 (prompt b095241fc956) 918/1207 tok $0.00076483 ok
+  · sql c8 [builder] build revenue summary (attempt 1) -> 1105 rows
+  · check output_schema FAIL
+■ step:build ok 6835ms
+▶ step:retry_gate (attempt 1)
+  ◆ decision repair_loop: retry
+■ step:retry_gate ok 1ms
+▶ step:build (attempt 1)
+  · llm l2 [builder] write_sql attempt 2 (prompt b095241fc956) 1514/1297 tok $0.00087989 ok
+  · sql c9 [builder] build revenue summary (attempt 2) -> 1105 rows
+■ step:build ok 5550ms
+▶ step:verify (attempt 2)
+  · sql c10 [verifier] candidate columns -> 0 rows
+  · sql c11 [verifier] control totals from source -> 1 rows
+  · sql c12 [verifier] candidate totals -> 1 rows
+  · sql c13 [verifier] per payment type reconciliation -> 1 rows
+  · sql c14 [verifier] per zone trip reconciliation -> 1 rows
+  · sql c15 [verifier] zone ids and labels match the lookup -> 1 rows
+  · sql c16 [verifier] payment labels follow the contract -> 1 rows
+  · sql c17 [verifier] review: totals by payment type -> 5 rows
+  · sql c18 [verifier] review: totals by borough -> 8 rows
+  · sql c19 [verifier] review: top zones -> 5 rows
+  · llm l3 [verifier] output_review (prompt 89076effd9f8) 1211/890 tok $0.00062271 ok
+  · check output_columns PASS
+  · check grain_unique PASS
+  · check trip_count_conservation PASS
+  · check fare_total PASS
+  · check tip_total PASS
+  · check revenue_total PASS
+  · check revenue_row_identity PASS
+  · check gross_billed_total PASS
+  · check negative_trips_total PASS
+  · check no_nulls PASS
+  · check per_payment_type PASS
+  · check per_zone_trips PASS
+  · check zone_integrity PASS
+  · check payment_labels PASS
+  · check revenue_per_trip_sanity PASS
+  · check llm_review PASS
+  ◆ decision verifier_verdict: accept=True failed=[]
+■ step:verify ok 5026ms
+▶ step:publish (attempt 2)
+  ◆ decision publish_gate: publish=True
+■ step:publish ok 171ms
+● run.end {"status": "PASS", "duration_s": 20.0, "budget": {"steps": [7, 20], "llm_calls": [3, 15], "tokens": [7037, 120000], "cost_usd": [0.002267, 0.5], "wall_seconds": [20.0, 600], "sql_calls": {"profiler": 

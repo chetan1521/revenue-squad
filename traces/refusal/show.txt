@@ -1,0 +1,22 @@
+▶ step:ingest
+  ● run.start {"month": "2024-01", "label": "D5__us-anthropic-claude-haiku-5-5", "model_id": "us.anthropic.claude-haiku-5-5", "contract_version": 1, "baseline_months": ["2024-01"]}
+■ step:ingest ok 70ms
+▶ step:profile
+  · sql c1 [profiler] read source schema -> 19 rows
+  · sql c2 [profiler] row count and per-column stats -> 1 rows
+  · sql c3 [profiler] payment_type domain -> 6 rows
+  · sql c4 [profiler] vendor domain -> 3 rows
+  · sql c5 [profiler] rows outside target month -> 1 rows
+  · sql c6 [profiler] fully duplicated rows -> 1 rows
+  · sql c7 [profiler] revenue component means after mapping -> 1 rows
+  · finding F1 domain payment_type rule=STOP
+  · finding F2 temporal tpep_pickup_datetime rule=INFO
+  · llm l1 [profiler] drift_analysis (prompt 18923bca58f0) 469/97 tok $0.00010494 ok
+  ◆ decision drift_policy: F1 rule=STOP model=STOP final=STOP
+  ◆ decision drift_policy: F2 rule=INFO model=None final=INFO
+  ◆ decision drift_overall: proceed=False
+■ step:profile ok 3217ms
+▶ step:refuse
+  ◆ decision refusal: drift_stop: Drift that can't be safely handled: F1 payment_type values not in the contract: {'9': 59214} (rows). Money that can't be
+■ step:refuse ok 21ms
+● run.end {"status": "REFUSED", "duration_s": 3.38, "budget": {"steps": [3, 20], "llm_calls": [1, 15], "tokens": [566, 120000], "cost_usd": [0.000105, 0.5], "wall_seconds": [3.4, 600], "sql_calls": {"profiler":

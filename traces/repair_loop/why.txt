@@ -1,0 +1,21 @@
+OUTCOME: PASS
+  published because every publish gate passed: drift_decision_allows, verifier_accepted, verdict_is_for_this_output, all_required_checks_ran, inputs_unchanged
+  ← verifier: 16/16 checks passed on the final attempt
+    ← trip_count_conservation: expected 2964606 actual 2964606
+        ← c11 [verifier] control totals from source: SELECT count(*) AS trips, sum(fare_amount) AS fare, sum(tip_amount) AS tip, sum(total_amount) AS gross, count(*) FILTER (WHERE fare_amount <
+            result: [[2964606, 53881922.66000471, 9889567.759999733, 79455941.5000809, 37447]]
+        ← c12 [verifier] candidate totals: SELECT sum(trips) AS trips, sum(fare_revenue) AS fare, sum(tip_revenue) AS tip, sum(revenue) AS revenue, sum(gross_billed) AS gross, sum(neg
+            result: [[2964606.0, 53881922.659999944, 9889567.760000123, 63771490.41999916, 79455941.49999756, 37447.0, 0, 0, 9.657815098762512e-07]]
+    ← revenue_total: expected 63771490.42 actual 63771490.42
+        ← c11 [verifier] control totals from source: SELECT count(*) AS trips, sum(fare_amount) AS fare, sum(tip_amount) AS tip, sum(total_amount) AS gross, count(*) FILTER (WHERE fare_amount <
+            result: [[2964606, 53881922.66000471, 9889567.759999733, 79455941.5000809, 37447]]
+        ← c12 [verifier] candidate totals: SELECT sum(trips) AS trips, sum(fare_revenue) AS fare, sum(tip_revenue) AS tip, sum(revenue) AS revenue, sum(gross_billed) AS gross, sum(neg
+            result: [[2964606.0, 53881922.659999944, 9889567.760000123, 63771490.41999916, 79455941.49999756, 37447.0, 0, 0, 9.657815098762512e-07]]
+    ← llm_review: expected ACCEPT actual ACCEPT
+        ← c17 [verifier] review: totals by payment type: SELECT payment_type, payment_type_label, sum(trips) AS trips, round(sum(revenue), 2) AS revenue, round(sum(revenue) / nullif(sum(trips), 0),
+            result: [[0, 'Flex fare / unspecified', 140162.0, 3022194.16, 21.56], [1, 'Credit card', 2319036.0, 52705039.16, 22.73], [2, 'Cash', 439185.0, 7847434.28, 17.87], [3, 'No charge', 19595.0, 132615.42, 6.77], [4, 'Dispute', 46628.0, 64207.4, 1.38]]
+        ← c18 [verifier] review: totals by borough: SELECT coalesce(borough, '(none)') AS borough, sum(trips) AS trips, round(sum(revenue), 2) AS revenue FROM candidate GROUP BY 1 ORDER BY rev
+            result: [['Manhattan', 2646933.0, 46504523.69], ['Queens', 273125.0, 15842256.38], ['Brooklyn', 25258.0, 760196.4], ['Unknown', 10360.0, 255433.52], ['Bronx', 6905.0, 226158.86], ['N/A', 1658.0, 149759.38], ['EWR', 295.0, 29743.77], ['Staten Island', 72.0, 3418.42]]
+        ← c19 [verifier] review: top zones: SELECT zone, borough, sum(trips) AS trips, round(sum(revenue), 2) AS revenue FROM candidate GROUP BY ALL ORDER BY revenue DESC LIMIT 5
+            result: [['JFK Airport', 'Queens', 145240.0, 9915044.33], ['LaGuardia Airport', 'Queens', 89530.0, 4488334.48], ['Midtown Center', 'Manhattan', 143469.0, 2623288.9], ['Times Sq/Theatre District', 'Manhattan', 106324.0, 2215668.14], ['Upper East Side South', 'Manhattan', 142707.0, 2107115.88]]
+        ← l3 [verifier] model call output_review (prompt 89076effd9f8)

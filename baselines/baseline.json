@@ -1,0 +1,134 @@
+{
+  "reference_months": [
+    "2024-01"
+  ],
+  "row_count_mean": 2964624.0,
+  "columns": {
+    "VendorID": {
+      "family": "integer",
+      "null_rate_max": 0.0,
+      "mean_min": 1.754204,
+      "mean_max": 1.754204
+    },
+    "tpep_pickup_datetime": {
+      "family": "timestamp",
+      "null_rate_max": 0.0,
+      "mean_min": null,
+      "mean_max": null
+    },
+    "tpep_dropoff_datetime": {
+      "family": "timestamp",
+      "null_rate_max": 0.0,
+      "mean_min": null,
+      "mean_max": null
+    },
+    "passenger_count": {
+      "family": "integer",
+      "null_rate_max": 0.047278,
+      "mean_min": 1.339281,
+      "mean_max": 1.339281
+    },
+    "trip_distance": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 3.652169,
+      "mean_max": 3.652169
+    },
+    "RatecodeID": {
+      "family": "integer",
+      "null_rate_max": 0.047278,
+      "mean_min": 2.069359,
+      "mean_max": 2.069359
+    },
+    "store_and_fwd_flag": {
+      "family": "text",
+      "null_rate_max": 0.047278,
+      "mean_min": null,
+      "mean_max": null
+    },
+    "PULocationID": {
+      "family": "integer",
+      "null_rate_max": 0.0,
+      "mean_min": 166.017884,
+      "mean_max": 166.017884
+    },
+    "DOLocationID": {
+      "family": "integer",
+      "null_rate_max": 0.0,
+      "mean_min": 165.116712,
+      "mean_max": 165.116712
+    },
+    "payment_type": {
+      "family": "integer",
+      "null_rate_max": 0.0,
+      "mean_min": 1.161271,
+      "mean_max": 1.161271
+    },
+    "fare_amount": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 18.175062,
+      "mean_max": 18.175062
+    },
+    "extra": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 1.451598,
+      "mean_max": 1.451598
+    },
+    "mta_tax": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 0.483382,
+      "mean_max": 0.483382
+    },
+    "tip_amount": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 3.33587,
+      "mean_max": 3.33587
+    },
+    "tolls_amount": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 0.527021,
+      "mean_max": 0.527021
+    },
+    "improvement_surcharge": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 0.975632,
+      "mean_max": 0.975632
+    },
+    "total_amount": {
+      "family": "numeric",
+      "null_rate_max": 0.0,
+      "mean_min": 26.801505,
+      "mean_max": 26.801505
+    },
+    "congestion_surcharge": {
+      "family": "numeric",
+      "null_rate_max": 0.047278,
+      "mean_min": 2.256122,
+      "mean_max": 2.256122
+    },
+    "Airport_fee": {
+      "family": "numeric",
+      "null_rate_max": 0.047278,
+      "mean_min": 0.141161,
+      "mean_max": 0.141161
+    }
+  },
+  "payment_types_seen": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "vendor_ids_seen": [
+    1,
+    2,
+    6
+  ]
+}

@@ -1,0 +1,41 @@
+# secrets
+.env
+*.pem
+
+# data (downloaded on demand)
+data/raw/*.parquet
+data/raw/*.csv
+data/scenarios/
+
+# run state (committed examples live in traces/)
+runs/
+state/
+refusals/
+
+# spend ledger is local; the summary is committed in docs/
+.spend/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# eval run copies (results and reports are committed in evals/results and docs/)
+evals/out/
+evals/*_log.txt
+
+# older results moved aside by the publish gate; offline mock runs
+outputs/_superseded/
+outputs/*-mock/
+
+# editor / OS / tool noise
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+!traces/*/run.log

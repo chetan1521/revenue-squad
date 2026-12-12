@@ -1,0 +1,308 @@
+[
+  {
+    "model": "amazon.nova-micro-v1:0",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.000353,
+      "run_id": "D1__amazon-nova-micro-v1-0_20261212T123500_9321f9"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.000228,
+      "run_id": "D1__amazon-nova-micro-v1-0_20261212T125319_9321f9"
+    }
+  },
+  {
+    "model": "amazon.nova-lite-v1:0",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000257,
+      "run_id": "D1__amazon-nova-lite-v1-0_20261212T123545_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000498,
+      "run_id": "D1__amazon-nova-lite-v1-0_20261212T125326_9321f9"
+    }
+  },
+  {
+    "model": "zai.glm-4.7-flash",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.00043,
+      "run_id": "D1__zai-glm-4-7-flash_20261212T123647_9321f9"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.000772,
+      "run_id": "D1__zai-glm-4-7-flash_20261212T125335_9321f9"
+    }
+  },
+  {
+    "model": "us.anthropic.claude-haiku-5-5",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "REFUSED",
+      "category": "drift_stop",
+      "cost_usd": 0.000414,
+      "run_id": "D1__us-anthropic-claude-haiku-5-5_20261212T123836_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.001584,
+      "run_id": "D1__us-anthropic-claude-haiku-5-5_20261212T125346_9321f9"
+    }
+  },
+  {
+    "model": "us.openai.gpt-6-luna",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.001107,
+      "run_id": "D1__us-openai-gpt-6-luna_20261212T124027_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000751,
+      "run_id": "D1__us-openai-gpt-6-luna_20261212T125400_9321f9"
+    }
+  },
+  {
+    "model": "openai.gpt-oss-120b-1:0",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.003127,
+      "run_id": "D1__openai-gpt-oss-120b-1-0_20261212T124214_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.001606,
+      "run_id": "D1__openai-gpt-oss-120b-1-0_20261212T125413_9321f9"
+    }
+  },
+  {
+    "model": "qwen.qwen3-32b-v1:0",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.001042,
+      "run_id": "D1__qwen-qwen3-32b-v1-0_20261212T124422_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000917,
+      "run_id": "D1__qwen-qwen3-32b-v1-0_20261212T125428_9321f9"
+    }
+  },
+  {
+    "model": "us.meta.llama4-scout-17b-instruct-v1:0",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000604,
+      "run_id": "D1__us-meta-llama4-scout-17b-instruct-v1-0_20261212T124532_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.000632,
+      "run_id": "D1__us-meta-llama4-scout-17b-instruct-v1-0_20261212T125436_9321f9"
+    }
+  },
+  {
+    "model": "mistral.mistral-large-3-675b-instruct",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.005491,
+      "run_id": "D1__mistral-mistral-large-3-675b-instruct_20261212T124656_9321f9"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.00192,
+      "run_id": "D1__mistral-mistral-large-3-675b-instruct_20261212T125442_9321f9"
+    }
+  },
+  {
+    "model": "us.anthropic.claude-sonnet-5-5",
+    "case": "D1",
+    "why": "I-10 drift evidence for case-only renames",
+    "old": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.026569,
+      "run_id": "D1__us-anthropic-claude-sonnet-5-5_20261212T124839_9321f9"
+    },
+    "new": {
+      "status": "PASS",
+      "category": null,
+      "cost_usd": 0.024427,
+      "run_id": "D1__us-anthropic-claude-sonnet-5-5_20261212T125449_9321f9"
+    }
+  },
+  {
+    "model": "amazon.nova-micro-v1:0",
+    "case": "R2024",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.000291,
+      "run_id": "R2024__amazon-nova-micro-v1-0_20261212T123445_c4d59d"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.000202,
+      "run_id": "R2024__amazon-nova-micro-v1-0_20261212T125508_c4d59d"
+    }
+  },
+  {
+    "model": "amazon.nova-micro-v1:0",
+    "case": "D3",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.000371,
+      "run_id": "D3__amazon-nova-micro-v1-0_20261212T123508_565bee"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.000326,
+      "run_id": "D3__amazon-nova-micro-v1-0_20261212T125516_565bee"
+    }
+  },
+  {
+    "model": "amazon.nova-micro-v1:0",
+    "case": "D7",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.000352,
+      "run_id": "D7__amazon-nova-micro-v1-0_20261212T123519_834a8d"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.000313,
+      "run_id": "D7__amazon-nova-micro-v1-0_20261212T125523_834a8d"
+    }
+  },
+  {
+    "model": "mistral.mistral-large-3-675b-instruct",
+    "case": "R2024",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "no_progress",
+      "cost_usd": 0.002701,
+      "run_id": "R2024__mistral-mistral-large-3-675b-instruct_20261212T124611_c4d59d"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.001613,
+      "run_id": "R2024__mistral-mistral-large-3-675b-instruct_20261212T125540_c4d59d"
+    }
+  },
+  {
+    "model": "mistral.mistral-large-3-675b-instruct",
+    "case": "R2025",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.005777,
+      "run_id": "R2025__mistral-mistral-large-3-675b-instruct_20261212T124624_9af277"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.00217,
+      "run_id": "R2025__mistral-mistral-large-3-675b-instruct_20261212T125553_9af277"
+    }
+  },
+  {
+    "model": "mistral.mistral-large-3-675b-instruct",
+    "case": "D3",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.005688,
+      "run_id": "D3__mistral-mistral-large-3-675b-instruct_20261212T124715_565bee"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.00206,
+      "run_id": "D3__mistral-mistral-large-3-675b-instruct_20261212T125603_565bee"
+    }
+  },
+  {
+    "model": "mistral.mistral-large-3-675b-instruct",
+    "case": "D7",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "repair_exhausted",
+      "cost_usd": 0.005512,
+      "run_id": "D7__mistral-mistral-large-3-675b-instruct_20261212T124744_834a8d"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.001933,
+      "run_id": "D7__mistral-mistral-large-3-675b-instruct_20261212T125609_834a8d"
+    }
+  },
+  {
+    "model": "openai.gpt-oss-120b-1:0",
+    "case": "R2025",
+    "why": "I-11 reviewer-only rejection escalates",
+    "old": {
+      "status": "REFUSED",
+      "category": "no_progress",
+      "cost_usd": 0.002703,
+      "run_id": "R2025__openai-gpt-oss-120b-1-0_20261212T124152_9af277"
+    },
+    "new": {
+      "status": "REFUSED",
+      "category": "review_rejected",
+      "cost_usd": 0.001737,
+      "run_id": "R2025__openai-gpt-oss-120b-1-0_20261212T125622_9af277"
+    }
+  }
+]

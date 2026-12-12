@@ -1,0 +1,5 @@
+OUTCOME: REFUSED
+  because: drift_stop: Drift that can't be safely handled: F1 payment_type values not in the contract: {'9': 59214} (rows). Money that can't be classified is not reported.
+    ← drift F1 domain payment_type: payment_type values not in the contract: {'9': 59214} (rows). Money that can't be classified is not reported.
+        ← c3 [profiler] payment_type domain: SELECT CAST("payment_type" AS VARCHAR) AS v, count(*) AS n FROM raw_trips GROUP BY 1 ORDER BY 1
+            result: [['0', 137449], ['1', 2272650], ['2', 430395], ['3', 19186], ['4', 45730], ['9', 59214]]
